@@ -1,0 +1,14 @@
+[0.195 s] X=query(10000) Y=base(1000000) k=10  sel=0.200% (nclass=500)  gamma=64 (CAPPED)  delta=40  efC=40
+[53.377 s] HNSW Y index ready
+[55.776 s] ACORN-gamma index ready (2.4 s)
+[56.291 s] orders: MST same-label 7.5% (cost 0.34 s) | Kruskal same-label 0.2% (cost 0.18 s)
+MSTQ,join,500,40,0.0746,262.57,0.339
+[56.291 s] GT ready
+
+=== join_k10_c500  sel=0.200%  gamma=64  delta=40 ===
+  hnsw_post              ef=5000   recall 0.8639  4.6896 ms/pt
+PLOT,join_k10_c500,hnsw_post,5000,0.8639,4.68960
+  kruskal_post           ef=5000   recall 0.8639  4.4345 ms/pt
+PLOT,join_k10_c500,kruskal_post,5000,0.8639,4.43450
+  mst_post               ef=5000   recall 0.8640  4.3316 ms/pt
+PLOT,join_k10_c500,mst_post,5000,0.8640,4.33160

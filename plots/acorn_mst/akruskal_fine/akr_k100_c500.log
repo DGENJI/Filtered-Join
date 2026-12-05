@@ -1,0 +1,394 @@
+[0.094 s] X=query(10000) Y=base(1000000) k=100  sel=0.200% (nclass=500)  gamma=64 (CAPPED)  delta=200  efC=200
+[0.377 s] HNSW Y index loaded in 0.3 s (built in 286.4 s)
+[0.551 s] ACORN-gamma index loaded in 0.2 s (built in 1418.8 s)
+[0.553 s] orders loaded: AMST same-label 32.3% (built 0.1 s) | Kruskal same-label 0.2% (built 0.7 s)
+MSTQ,join,500,200,0.3228,0.149
+[0.554 s] GT ready
+[0.909 s] ef grids: post=4 pts, acorn1=4 pts, acorn_gamma=4 pts
+INDEX,join_k100_c500,500,hnsw_Y,286.429,264324848,784324848
+INDEX,join_k100_c500,500,acorn_gamma_Y,1418.800,596273928,1108273928
+INDEX,join_k100_c500,500,order_mst_X,0.149,80000,80000
+INDEX,join_k100_c500,500,order_kruskal_X,0.676,80000,80000
+INDEX,join_k100_c500,500,order_akr_t0.01_X,0.159,80000,80000
+INDEX,join_k100_c500,500,order_akr_t0.05_X,0.159,80000,80000
+INDEX,join_k100_c500,500,order_akr_t0.10_X,0.159,80000,80000
+INDEX,join_k100_c500,500,order_akr_t0.20_X,0.159,80000,80000
+METHOD,join_k100_c500,500,hnsw_post,286.429,264324848,784324848
+METHOD,join_k100_c500,500,kruskal_post,287.105,264404848,784404848
+METHOD,join_k100_c500,500,mst_post,286.578,264404848,784404848
+METHOD,join_k100_c500,500,acorn1,286.429,264324848,784324848
+METHOD,join_k100_c500,500,kruskal_acorn1,287.105,264404848,784404848
+METHOD,join_k100_c500,500,mst_acorn1,286.578,264404848,784404848
+METHOD,join_k100_c500,500,acorn_gamma,1418.800,596273928,1108273928
+METHOD,join_k100_c500,500,kruskal_acorn_gamma,1419.476,596353928,1108353928
+METHOD,join_k100_c500,500,mst_acorn_gamma,1418.949,596353928,1108353928
+METHOD,join_k100_c500,500,akr_t0.01_post,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.01_acorn1,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.01_acorn_gamma,1418.959,596353928,1108353928
+METHOD,join_k100_c500,500,akr_t0.05_post,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.05_acorn1,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.05_acorn_gamma,1418.959,596353928,1108353928
+METHOD,join_k100_c500,500,akr_t0.10_post,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.10_acorn1,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.10_acorn_gamma,1418.959,596353928,1108353928
+METHOD,join_k100_c500,500,akr_t0.20_post,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.20_acorn1,286.588,264404848,784404848
+METHOD,join_k100_c500,500,akr_t0.20_acorn_gamma,1418.959,596353928,1108353928
+
+--- index cost (graph = adjacency only; total adds the shared vectors; build times measured with OMP_NUM_THREADS=32) ---
+  HNSW over Y        build    286.4 s   graph    252.1 MB   total    748.0 MB
+  ACORN-g over Y     build   1418.8 s   graph    568.7 MB   total   1056.9 MB
+  MST order over X   build     0.15 s   graph      0.1 MB   total      0.1 MB
+  Kruskal order / X  build     0.68 s   graph      0.1 MB   total      0.1 MB
+
+=== join_k100_c500  sel=0.200%  gamma=64  delta=200 ===
+  hnsw_post              ef=400    recall 0.0078    0.7038 ms/pt       7265 dist/pt  (search 0.7038 + order 0.0000)
+PLOT,join_k100_c500,hnsw_post,400,0.0078,0.70383
+PLOTJ,join_k100_c500,hnsw_post,400,0.0078,0.70383
+DIST,join_k100_c500,hnsw_post,400,0.0078,7265.3
+  kruskal_post           ef=400    recall 0.0078    0.7104 ms/pt       7265 dist/pt  (search 0.6428 + order 0.0676)
+PLOT,join_k100_c500,kruskal_post,400,0.0078,0.71044
+PLOTJ,join_k100_c500,kruskal_post,400,0.0078,0.64284
+DIST,join_k100_c500,kruskal_post,400,0.0078,7265.0
+  mst_post               ef=400    recall 0.0078    0.6883 ms/pt       7265 dist/pt  (search 0.6734 + order 0.0149)
+PLOT,join_k100_c500,mst_post,400,0.0078,0.68833
+PLOTJ,join_k100_c500,mst_post,400,0.0078,0.67343
+DIST,join_k100_c500,mst_post,400,0.0078,7265.3
+  hnsw_post              ef=900    recall 0.0171    1.3691 ms/pt      13453 dist/pt  (search 1.3691 + order 0.0000)
+PLOT,join_k100_c500,hnsw_post,900,0.0171,1.36911
+PLOTJ,join_k100_c500,hnsw_post,900,0.0171,1.36911
+DIST,join_k100_c500,hnsw_post,900,0.0171,13452.6
+  kruskal_post           ef=900    recall 0.0171    1.3245 ms/pt      13453 dist/pt  (search 1.2569 + order 0.0676)
+PLOT,join_k100_c500,kruskal_post,900,0.0171,1.32451
+PLOTJ,join_k100_c500,kruskal_post,900,0.0171,1.25691
+DIST,join_k100_c500,kruskal_post,900,0.0171,13452.6
+  mst_post               ef=900    recall 0.0171    1.3211 ms/pt      13453 dist/pt  (search 1.3062 + order 0.0149)
+PLOT,join_k100_c500,mst_post,900,0.0171,1.32108
+PLOTJ,join_k100_c500,mst_post,900,0.0171,1.30618
+DIST,join_k100_c500,mst_post,900,0.0171,13453.1
+  hnsw_post              ef=1400   recall 0.0272    1.9687 ms/pt      18655 dist/pt  (search 1.9687 + order 0.0000)
+PLOT,join_k100_c500,hnsw_post,1400,0.0272,1.96865
+PLOTJ,join_k100_c500,hnsw_post,1400,0.0272,1.96865
+DIST,join_k100_c500,hnsw_post,1400,0.0272,18655.0
+  kruskal_post           ef=1400   recall 0.0272    1.8679 ms/pt      18655 dist/pt  (search 1.8003 + order 0.0676)
+PLOT,join_k100_c500,kruskal_post,1400,0.0272,1.86792
+PLOTJ,join_k100_c500,kruskal_post,1400,0.0272,1.80032
+DIST,join_k100_c500,kruskal_post,1400,0.0272,18655.3
+  mst_post               ef=1400   recall 0.0272    1.8983 ms/pt      18656 dist/pt  (search 1.8834 + order 0.0149)
+PLOT,join_k100_c500,mst_post,1400,0.0272,1.89833
+PLOTJ,join_k100_c500,mst_post,1400,0.0272,1.88343
+DIST,join_k100_c500,mst_post,1400,0.0272,18655.9
+  hnsw_post              ef=2000   recall 0.0400    2.6299 ms/pt      24176 dist/pt  (search 2.6299 + order 0.0000)
+PLOT,join_k100_c500,hnsw_post,2000,0.0400,2.62992
+PLOTJ,join_k100_c500,hnsw_post,2000,0.0400,2.62992
+DIST,join_k100_c500,hnsw_post,2000,0.0400,24176.1
+  kruskal_post           ef=2000   recall 0.0400    2.4932 ms/pt      24177 dist/pt  (search 2.4256 + order 0.0676)
+PLOT,join_k100_c500,kruskal_post,2000,0.0400,2.49316
+PLOTJ,join_k100_c500,kruskal_post,2000,0.0400,2.42556
+DIST,join_k100_c500,kruskal_post,2000,0.0400,24176.5
+  mst_post               ef=2000   recall 0.0400    2.5363 ms/pt      24177 dist/pt  (search 2.5214 + order 0.0149)
+PLOT,join_k100_c500,mst_post,2000,0.0400,2.53632
+PLOTJ,join_k100_c500,mst_post,2000,0.0400,2.52142
+DIST,join_k100_c500,mst_post,2000,0.0400,24177.3
+  acorn1                 ef=128    recall 0.3711    0.4757 ms/pt        304 dist/pt  (search 0.4757 + order 0.0000)
+PLOT,join_k100_c500,acorn1,128,0.3711,0.47573
+PLOTJ,join_k100_c500,acorn1,128,0.3711,0.47573
+DIST,join_k100_c500,acorn1,128,0.3711,304.1
+  kruskal_acorn1         ef=128    recall 0.6573    0.6477 ms/pt        431 dist/pt  (search 0.5801 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn1,128,0.6573,0.64773
+PLOTJ,join_k100_c500,kruskal_acorn1,128,0.6573,0.58013
+DIST,join_k100_c500,kruskal_acorn1,128,0.6573,430.9
+  mst_acorn1             ef=128    recall 0.6470    0.6103 ms/pt        419 dist/pt  (search 0.5954 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn1,128,0.6470,0.61032
+PLOTJ,join_k100_c500,mst_acorn1,128,0.6470,0.59542
+DIST,join_k100_c500,mst_acorn1,128,0.6470,419.4
+  acorn1                 ef=192    recall 0.4149    0.6899 ms/pt        356 dist/pt  (search 0.6899 + order 0.0000)
+PLOT,join_k100_c500,acorn1,192,0.4149,0.68988
+PLOTJ,join_k100_c500,acorn1,192,0.4149,0.68988
+DIST,join_k100_c500,acorn1,192,0.4149,356.0
+  kruskal_acorn1         ef=192    recall 0.7396    0.9317 ms/pt        494 dist/pt  (search 0.8641 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn1,192,0.7396,0.93171
+PLOTJ,join_k100_c500,kruskal_acorn1,192,0.7396,0.86411
+DIST,join_k100_c500,kruskal_acorn1,192,0.7396,493.6
+  mst_acorn1             ef=192    recall 0.7182    0.8949 ms/pt        484 dist/pt  (search 0.8800 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn1,192,0.7182,0.89490
+PLOTJ,join_k100_c500,mst_acorn1,192,0.7182,0.88000
+DIST,join_k100_c500,mst_acorn1,192,0.7182,484.4
+  acorn1                 ef=320    recall 0.4557    1.1236 ms/pt        444 dist/pt  (search 1.1236 + order 0.0000)
+PLOT,join_k100_c500,acorn1,320,0.4557,1.12356
+PLOTJ,join_k100_c500,acorn1,320,0.4557,1.12356
+DIST,join_k100_c500,acorn1,320,0.4557,443.6
+  kruskal_acorn1         ef=320    recall 0.8075    1.5366 ms/pt        610 dist/pt  (search 1.4690 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn1,320,0.8075,1.53664
+PLOTJ,join_k100_c500,kruskal_acorn1,320,0.8075,1.46904
+DIST,join_k100_c500,kruskal_acorn1,320,0.8075,610.0
+  mst_acorn1             ef=320    recall 0.7800    1.5021 ms/pt        602 dist/pt  (search 1.4872 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn1,320,0.7800,1.50207
+PLOTJ,join_k100_c500,mst_acorn1,320,0.7800,1.48717
+DIST,join_k100_c500,mst_acorn1,320,0.7800,602.2
+  acorn1                 ef=512    recall 0.4758    1.7495 ms/pt        548 dist/pt  (search 1.7495 + order 0.0000)
+PLOT,join_k100_c500,acorn1,512,0.4758,1.74949
+PLOTJ,join_k100_c500,acorn1,512,0.4758,1.74949
+DIST,join_k100_c500,acorn1,512,0.4758,548.1
+  kruskal_acorn1         ef=512    recall 0.8356    2.4986 ms/pt        768 dist/pt  (search 2.4310 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn1,512,0.8356,2.49862
+PLOTJ,join_k100_c500,kruskal_acorn1,512,0.8356,2.43102
+DIST,join_k100_c500,kruskal_acorn1,512,0.8356,768.5
+  mst_acorn1             ef=512    recall 0.8052    2.4550 ms/pt        757 dist/pt  (search 2.4401 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn1,512,0.8052,2.45502
+PLOTJ,join_k100_c500,mst_acorn1,512,0.8052,2.44012
+DIST,join_k100_c500,mst_acorn1,512,0.8052,757.0
+  acorn_gamma            ef=128    recall 0.0488    0.1818 ms/pt         41 dist/pt  (search 0.1818 + order 0.0000)
+PLOT,join_k100_c500,acorn_gamma,128,0.0488,0.18177
+PLOTJ,join_k100_c500,acorn_gamma,128,0.0488,0.18177
+DIST,join_k100_c500,acorn_gamma,128,0.0488,41.2
+  kruskal_acorn_gamma    ef=128    recall 0.4538    0.6914 ms/pt        227 dist/pt  (search 0.6238 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn_gamma,128,0.4538,0.69142
+PLOTJ,join_k100_c500,kruskal_acorn_gamma,128,0.4538,0.62382
+DIST,join_k100_c500,kruskal_acorn_gamma,128,0.4538,226.6
+  mst_acorn_gamma        ef=128    recall 0.4151    0.6308 ms/pt        212 dist/pt  (search 0.6159 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn_gamma,128,0.4151,0.63081
+PLOTJ,join_k100_c500,mst_acorn_gamma,128,0.4151,0.61591
+DIST,join_k100_c500,mst_acorn_gamma,128,0.4151,211.7
+  acorn_gamma            ef=192    recall 0.0511    0.1998 ms/pt         46 dist/pt  (search 0.1998 + order 0.0000)
+PLOT,join_k100_c500,acorn_gamma,192,0.0511,0.19981
+PLOTJ,join_k100_c500,acorn_gamma,192,0.0511,0.19981
+DIST,join_k100_c500,acorn_gamma,192,0.0511,45.7
+  kruskal_acorn_gamma    ef=192    recall 0.5326    0.9451 ms/pt        275 dist/pt  (search 0.8775 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn_gamma,192,0.5326,0.94512
+PLOTJ,join_k100_c500,kruskal_acorn_gamma,192,0.5326,0.87752
+DIST,join_k100_c500,kruskal_acorn_gamma,192,0.5326,275.5
+  mst_acorn_gamma        ef=192    recall 0.4726    0.8772 ms/pt        261 dist/pt  (search 0.8623 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn_gamma,192,0.4726,0.87717
+PLOTJ,join_k100_c500,mst_acorn_gamma,192,0.4726,0.86227
+DIST,join_k100_c500,mst_acorn_gamma,192,0.4726,260.5
+  acorn_gamma            ef=320    recall 0.0517    0.2123 ms/pt         48 dist/pt  (search 0.2123 + order 0.0000)
+PLOT,join_k100_c500,acorn_gamma,320,0.0517,0.21226
+PLOTJ,join_k100_c500,acorn_gamma,320,0.0517,0.21226
+DIST,join_k100_c500,acorn_gamma,320,0.0517,48.3
+  kruskal_acorn_gamma    ef=320    recall 0.5978    1.4677 ms/pt        368 dist/pt  (search 1.4001 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn_gamma,320,0.5978,1.46770
+PLOTJ,join_k100_c500,kruskal_acorn_gamma,320,0.5978,1.40010
+DIST,join_k100_c500,kruskal_acorn_gamma,320,0.5978,367.9
+  mst_acorn_gamma        ef=320    recall 0.5219    1.3336 ms/pt        342 dist/pt  (search 1.3187 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn_gamma,320,0.5219,1.33360
+PLOTJ,join_k100_c500,mst_acorn_gamma,320,0.5219,1.31870
+DIST,join_k100_c500,mst_acorn_gamma,320,0.5219,341.7
+  acorn_gamma            ef=512    recall 0.0517    0.2154 ms/pt         49 dist/pt  (search 0.2154 + order 0.0000)
+PLOT,join_k100_c500,acorn_gamma,512,0.0517,0.21545
+PLOTJ,join_k100_c500,acorn_gamma,512,0.0517,0.21545
+DIST,join_k100_c500,acorn_gamma,512,0.0517,48.6
+  kruskal_acorn_gamma    ef=512    recall 0.6124    1.9828 ms/pt        456 dist/pt  (search 1.9152 + order 0.0676)
+PLOT,join_k100_c500,kruskal_acorn_gamma,512,0.6124,1.98278
+PLOTJ,join_k100_c500,kruskal_acorn_gamma,512,0.6124,1.91518
+DIST,join_k100_c500,kruskal_acorn_gamma,512,0.6124,456.4
+  mst_acorn_gamma        ef=512    recall 0.5330    1.7032 ms/pt        408 dist/pt  (search 1.6883 + order 0.0149)
+PLOT,join_k100_c500,mst_acorn_gamma,512,0.5330,1.70324
+PLOTJ,join_k100_c500,mst_acorn_gamma,512,0.5330,1.68834
+DIST,join_k100_c500,mst_acorn_gamma,512,0.5330,408.3
+
+--- attribute-aware Kruskal, theta = 0.01 (same-label parents 0.2%, built 0.16 s) ---
+AKRQ,join,500,0.010,0.0022,0.159
+  akr_t0.01_post         ef=400    recall 0.0078    0.6589 ms/pt       7265 dist/pt  (search 0.6430 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_post,400,0.0078,0.65888
+PLOTJ,join_k100_c500,akr_t0.01_post,400,0.0078,0.64298
+DIST,join_k100_c500,akr_t0.01_post,400,0.0078,7265.0
+  akr_t0.01_post         ef=900    recall 0.0171    1.2660 ms/pt      13453 dist/pt  (search 1.2501 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_post,900,0.0171,1.26601
+PLOTJ,join_k100_c500,akr_t0.01_post,900,0.0171,1.25011
+DIST,join_k100_c500,akr_t0.01_post,900,0.0171,13452.6
+  akr_t0.01_post         ef=1400   recall 0.0272    1.8248 ms/pt      18655 dist/pt  (search 1.8089 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_post,1400,0.0272,1.82485
+PLOTJ,join_k100_c500,akr_t0.01_post,1400,0.0272,1.80895
+DIST,join_k100_c500,akr_t0.01_post,1400,0.0272,18655.3
+  akr_t0.01_post         ef=2000   recall 0.0400    2.4385 ms/pt      24177 dist/pt  (search 2.4226 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_post,2000,0.0400,2.43853
+PLOTJ,join_k100_c500,akr_t0.01_post,2000,0.0400,2.42263
+DIST,join_k100_c500,akr_t0.01_post,2000,0.0400,24176.5
+  akr_t0.01_acorn1       ef=128    recall 0.6573    0.5956 ms/pt        431 dist/pt  (search 0.5797 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn1,128,0.6573,0.59558
+PLOTJ,join_k100_c500,akr_t0.01_acorn1,128,0.6573,0.57968
+DIST,join_k100_c500,akr_t0.01_acorn1,128,0.6573,430.9
+  akr_t0.01_acorn1       ef=192    recall 0.7396    0.8746 ms/pt        494 dist/pt  (search 0.8587 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn1,192,0.7396,0.87463
+PLOTJ,join_k100_c500,akr_t0.01_acorn1,192,0.7396,0.85873
+DIST,join_k100_c500,akr_t0.01_acorn1,192,0.7396,493.6
+  akr_t0.01_acorn1       ef=320    recall 0.8076    1.4866 ms/pt        610 dist/pt  (search 1.4707 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn1,320,0.8076,1.48657
+PLOTJ,join_k100_c500,akr_t0.01_acorn1,320,0.8076,1.47067
+DIST,join_k100_c500,akr_t0.01_acorn1,320,0.8076,610.0
+  akr_t0.01_acorn1       ef=512    recall 0.8357    2.4497 ms/pt        768 dist/pt  (search 2.4338 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn1,512,0.8357,2.44967
+PLOTJ,join_k100_c500,akr_t0.01_acorn1,512,0.8357,2.43377
+DIST,join_k100_c500,akr_t0.01_acorn1,512,0.8357,768.5
+  akr_t0.01_acorn_gamma  ef=128    recall 0.4538    0.6395 ms/pt        227 dist/pt  (search 0.6236 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn_gamma,128,0.4538,0.63948
+PLOTJ,join_k100_c500,akr_t0.01_acorn_gamma,128,0.4538,0.62358
+DIST,join_k100_c500,akr_t0.01_acorn_gamma,128,0.4538,226.5
+  akr_t0.01_acorn_gamma  ef=192    recall 0.5326    0.9028 ms/pt        276 dist/pt  (search 0.8869 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn_gamma,192,0.5326,0.90280
+PLOTJ,join_k100_c500,akr_t0.01_acorn_gamma,192,0.5326,0.88690
+DIST,join_k100_c500,akr_t0.01_acorn_gamma,192,0.5326,275.5
+  akr_t0.01_acorn_gamma  ef=320    recall 0.5979    1.4472 ms/pt        368 dist/pt  (search 1.4313 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn_gamma,320,0.5979,1.44721
+PLOTJ,join_k100_c500,akr_t0.01_acorn_gamma,320,0.5979,1.43131
+DIST,join_k100_c500,akr_t0.01_acorn_gamma,320,0.5979,367.8
+  akr_t0.01_acorn_gamma  ef=512    recall 0.6124    1.9109 ms/pt        456 dist/pt  (search 1.8950 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.01_acorn_gamma,512,0.6124,1.91091
+PLOTJ,join_k100_c500,akr_t0.01_acorn_gamma,512,0.6124,1.89501
+DIST,join_k100_c500,akr_t0.01_acorn_gamma,512,0.6124,456.4
+
+--- attribute-aware Kruskal, theta = 0.05 (same-label parents 0.4%, built 0.16 s) ---
+AKRQ,join,500,0.050,0.0036,0.159
+  akr_t0.05_post         ef=400    recall 0.0078    0.6577 ms/pt       7265 dist/pt  (search 0.6418 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_post,400,0.0078,0.65765
+PLOTJ,join_k100_c500,akr_t0.05_post,400,0.0078,0.64175
+DIST,join_k100_c500,akr_t0.05_post,400,0.0078,7265.0
+  akr_t0.05_post         ef=900    recall 0.0171    1.2607 ms/pt      13453 dist/pt  (search 1.2448 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_post,900,0.0171,1.26068
+PLOTJ,join_k100_c500,akr_t0.05_post,900,0.0171,1.24478
+DIST,join_k100_c500,akr_t0.05_post,900,0.0171,13452.6
+  akr_t0.05_post         ef=1400   recall 0.0272    1.8204 ms/pt      18655 dist/pt  (search 1.8045 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_post,1400,0.0272,1.82043
+PLOTJ,join_k100_c500,akr_t0.05_post,1400,0.0272,1.80453
+DIST,join_k100_c500,akr_t0.05_post,1400,0.0272,18655.3
+  akr_t0.05_post         ef=2000   recall 0.0400    2.4382 ms/pt      24177 dist/pt  (search 2.4223 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_post,2000,0.0400,2.43822
+PLOTJ,join_k100_c500,akr_t0.05_post,2000,0.0400,2.42232
+DIST,join_k100_c500,akr_t0.05_post,2000,0.0400,24176.5
+  akr_t0.05_acorn1       ef=128    recall 0.6574    0.5973 ms/pt        431 dist/pt  (search 0.5814 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn1,128,0.6574,0.59732
+PLOTJ,join_k100_c500,akr_t0.05_acorn1,128,0.6574,0.58142
+DIST,join_k100_c500,akr_t0.05_acorn1,128,0.6574,430.8
+  akr_t0.05_acorn1       ef=192    recall 0.7397    0.8787 ms/pt        494 dist/pt  (search 0.8628 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn1,192,0.7397,0.87872
+PLOTJ,join_k100_c500,akr_t0.05_acorn1,192,0.7397,0.86282
+DIST,join_k100_c500,akr_t0.05_acorn1,192,0.7397,493.6
+  akr_t0.05_acorn1       ef=320    recall 0.8076    1.4782 ms/pt        610 dist/pt  (search 1.4623 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn1,320,0.8076,1.47819
+PLOTJ,join_k100_c500,akr_t0.05_acorn1,320,0.8076,1.46229
+DIST,join_k100_c500,akr_t0.05_acorn1,320,0.8076,609.9
+  akr_t0.05_acorn1       ef=512    recall 0.8357    2.4206 ms/pt        768 dist/pt  (search 2.4047 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn1,512,0.8357,2.42060
+PLOTJ,join_k100_c500,akr_t0.05_acorn1,512,0.8357,2.40470
+DIST,join_k100_c500,akr_t0.05_acorn1,512,0.8357,768.4
+  akr_t0.05_acorn_gamma  ef=128    recall 0.4538    0.6339 ms/pt        226 dist/pt  (search 0.6180 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn_gamma,128,0.4538,0.63394
+PLOTJ,join_k100_c500,akr_t0.05_acorn_gamma,128,0.4538,0.61804
+DIST,join_k100_c500,akr_t0.05_acorn_gamma,128,0.4538,226.5
+  akr_t0.05_acorn_gamma  ef=192    recall 0.5326    0.9019 ms/pt        275 dist/pt  (search 0.8860 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn_gamma,192,0.5326,0.90194
+PLOTJ,join_k100_c500,akr_t0.05_acorn_gamma,192,0.5326,0.88604
+DIST,join_k100_c500,akr_t0.05_acorn_gamma,192,0.5326,275.4
+  akr_t0.05_acorn_gamma  ef=320    recall 0.5979    1.4164 ms/pt        368 dist/pt  (search 1.4005 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn_gamma,320,0.5979,1.41636
+PLOTJ,join_k100_c500,akr_t0.05_acorn_gamma,320,0.5979,1.40046
+DIST,join_k100_c500,akr_t0.05_acorn_gamma,320,0.5979,367.7
+  akr_t0.05_acorn_gamma  ef=512    recall 0.6124    1.9124 ms/pt        456 dist/pt  (search 1.8965 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.05_acorn_gamma,512,0.6124,1.91244
+PLOTJ,join_k100_c500,akr_t0.05_acorn_gamma,512,0.6124,1.89654
+DIST,join_k100_c500,akr_t0.05_acorn_gamma,512,0.6124,456.2
+
+--- attribute-aware Kruskal, theta = 0.10 (same-label parents 0.7%, built 0.16 s) ---
+AKRQ,join,500,0.100,0.0070,0.159
+  akr_t0.10_post         ef=400    recall 0.0078    0.6546 ms/pt       7265 dist/pt  (search 0.6387 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_post,400,0.0078,0.65461
+PLOTJ,join_k100_c500,akr_t0.10_post,400,0.0078,0.63871
+DIST,join_k100_c500,akr_t0.10_post,400,0.0078,7265.0
+  akr_t0.10_post         ef=900    recall 0.0171    1.2625 ms/pt      13453 dist/pt  (search 1.2466 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_post,900,0.0171,1.26251
+PLOTJ,join_k100_c500,akr_t0.10_post,900,0.0171,1.24661
+DIST,join_k100_c500,akr_t0.10_post,900,0.0171,13452.6
+  akr_t0.10_post         ef=1400   recall 0.0272    1.8167 ms/pt      18655 dist/pt  (search 1.8008 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_post,1400,0.0272,1.81670
+PLOTJ,join_k100_c500,akr_t0.10_post,1400,0.0272,1.80080
+DIST,join_k100_c500,akr_t0.10_post,1400,0.0272,18655.3
+  akr_t0.10_post         ef=2000   recall 0.0400    2.4273 ms/pt      24177 dist/pt  (search 2.4114 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_post,2000,0.0400,2.42730
+PLOTJ,join_k100_c500,akr_t0.10_post,2000,0.0400,2.41140
+DIST,join_k100_c500,akr_t0.10_post,2000,0.0400,24176.5
+  akr_t0.10_acorn1       ef=128    recall 0.6574    0.5916 ms/pt        431 dist/pt  (search 0.5757 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn1,128,0.6574,0.59163
+PLOTJ,join_k100_c500,akr_t0.10_acorn1,128,0.6574,0.57573
+DIST,join_k100_c500,akr_t0.10_acorn1,128,0.6574,430.6
+  akr_t0.10_acorn1       ef=192    recall 0.7396    0.8825 ms/pt        493 dist/pt  (search 0.8666 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn1,192,0.7396,0.88252
+PLOTJ,join_k100_c500,akr_t0.10_acorn1,192,0.7396,0.86662
+DIST,join_k100_c500,akr_t0.10_acorn1,192,0.7396,493.4
+  akr_t0.10_acorn1       ef=320    recall 0.8075    1.4887 ms/pt        610 dist/pt  (search 1.4728 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn1,320,0.8075,1.48871
+PLOTJ,join_k100_c500,akr_t0.10_acorn1,320,0.8075,1.47281
+DIST,join_k100_c500,akr_t0.10_acorn1,320,0.8075,609.8
+  akr_t0.10_acorn1       ef=512    recall 0.8355    2.4341 ms/pt        768 dist/pt  (search 2.4182 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn1,512,0.8355,2.43414
+PLOTJ,join_k100_c500,akr_t0.10_acorn1,512,0.8355,2.41824
+DIST,join_k100_c500,akr_t0.10_acorn1,512,0.8355,768.3
+  akr_t0.10_acorn_gamma  ef=128    recall 0.4540    0.6350 ms/pt        226 dist/pt  (search 0.6191 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn_gamma,128,0.4540,0.63501
+PLOTJ,join_k100_c500,akr_t0.10_acorn_gamma,128,0.4540,0.61911
+DIST,join_k100_c500,akr_t0.10_acorn_gamma,128,0.4540,226.3
+  akr_t0.10_acorn_gamma  ef=192    recall 0.5326    0.8951 ms/pt        275 dist/pt  (search 0.8792 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn_gamma,192,0.5326,0.89508
+PLOTJ,join_k100_c500,akr_t0.10_acorn_gamma,192,0.5326,0.87918
+DIST,join_k100_c500,akr_t0.10_acorn_gamma,192,0.5326,275.2
+  akr_t0.10_acorn_gamma  ef=320    recall 0.5977    1.4312 ms/pt        367 dist/pt  (search 1.4153 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn_gamma,320,0.5977,1.43119
+PLOTJ,join_k100_c500,akr_t0.10_acorn_gamma,320,0.5977,1.41529
+DIST,join_k100_c500,akr_t0.10_acorn_gamma,320,0.5977,367.5
+  akr_t0.10_acorn_gamma  ef=512    recall 0.6122    1.9162 ms/pt        456 dist/pt  (search 1.9003 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.10_acorn_gamma,512,0.6122,1.91616
+PLOTJ,join_k100_c500,akr_t0.10_acorn_gamma,512,0.6122,1.90026
+DIST,join_k100_c500,akr_t0.10_acorn_gamma,512,0.6122,455.6
+
+--- attribute-aware Kruskal, theta = 0.20 (same-label parents 1.4%, built 0.16 s) ---
+AKRQ,join,500,0.200,0.0137,0.159
+  akr_t0.20_post         ef=400    recall 0.0078    0.6599 ms/pt       7265 dist/pt  (search 0.6440 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_post,400,0.0078,0.65988
+PLOTJ,join_k100_c500,akr_t0.20_post,400,0.0078,0.64398
+DIST,join_k100_c500,akr_t0.20_post,400,0.0078,7265.0
+  akr_t0.20_post         ef=900    recall 0.0171    1.2775 ms/pt      13453 dist/pt  (search 1.2616 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_post,900,0.0171,1.27751
+PLOTJ,join_k100_c500,akr_t0.20_post,900,0.0171,1.26161
+DIST,join_k100_c500,akr_t0.20_post,900,0.0171,13452.6
+  akr_t0.20_post         ef=1400   recall 0.0272    1.8194 ms/pt      18655 dist/pt  (search 1.8035 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_post,1400,0.0272,1.81939
+PLOTJ,join_k100_c500,akr_t0.20_post,1400,0.0272,1.80349
+DIST,join_k100_c500,akr_t0.20_post,1400,0.0272,18655.3
+  akr_t0.20_post         ef=2000   recall 0.0400    2.4420 ms/pt      24177 dist/pt  (search 2.4261 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_post,2000,0.0400,2.44203
+PLOTJ,join_k100_c500,akr_t0.20_post,2000,0.0400,2.42613
+DIST,join_k100_c500,akr_t0.20_post,2000,0.0400,24176.5
+  akr_t0.20_acorn1       ef=128    recall 0.6579    0.5983 ms/pt        430 dist/pt  (search 0.5824 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn1,128,0.6579,0.59832
+PLOTJ,join_k100_c500,akr_t0.20_acorn1,128,0.6579,0.58242
+DIST,join_k100_c500,akr_t0.20_acorn1,128,0.6579,430.3
+  akr_t0.20_acorn1       ef=192    recall 0.7395    0.8818 ms/pt        493 dist/pt  (search 0.8659 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn1,192,0.7395,0.88178
+PLOTJ,join_k100_c500,akr_t0.20_acorn1,192,0.7395,0.86588
+DIST,join_k100_c500,akr_t0.20_acorn1,192,0.7395,493.1
+  akr_t0.20_acorn1       ef=320    recall 0.8071    1.4909 ms/pt        610 dist/pt  (search 1.4750 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn1,320,0.8071,1.49090
+PLOTJ,join_k100_c500,akr_t0.20_acorn1,320,0.8071,1.47500
+DIST,join_k100_c500,akr_t0.20_acorn1,320,0.8071,609.5
+  akr_t0.20_acorn1       ef=512    recall 0.8349    2.4205 ms/pt        768 dist/pt  (search 2.4046 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn1,512,0.8349,2.42054
+PLOTJ,join_k100_c500,akr_t0.20_acorn1,512,0.8349,2.40464
+DIST,join_k100_c500,akr_t0.20_acorn1,512,0.8349,768.0
+  akr_t0.20_acorn_gamma  ef=128    recall 0.4540    0.6374 ms/pt        226 dist/pt  (search 0.6215 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn_gamma,128,0.4540,0.63737
+PLOTJ,join_k100_c500,akr_t0.20_acorn_gamma,128,0.4540,0.62147
+DIST,join_k100_c500,akr_t0.20_acorn_gamma,128,0.4540,225.9
+  akr_t0.20_acorn_gamma  ef=192    recall 0.5324    0.8922 ms/pt        275 dist/pt  (search 0.8763 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn_gamma,192,0.5324,0.89225
+PLOTJ,join_k100_c500,akr_t0.20_acorn_gamma,192,0.5324,0.87635
+DIST,join_k100_c500,akr_t0.20_acorn_gamma,192,0.5324,274.9
+  akr_t0.20_acorn_gamma  ef=320    recall 0.5974    1.4178 ms/pt        367 dist/pt  (search 1.4019 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn_gamma,320,0.5974,1.41778
+PLOTJ,join_k100_c500,akr_t0.20_acorn_gamma,320,0.5974,1.40188
+DIST,join_k100_c500,akr_t0.20_acorn_gamma,320,0.5974,367.0
+  akr_t0.20_acorn_gamma  ef=512    recall 0.6117    1.9085 ms/pt        455 dist/pt  (search 1.8926 + order 0.0159)
+PLOT,join_k100_c500,akr_t0.20_acorn_gamma,512,0.6117,1.90847
+PLOTJ,join_k100_c500,akr_t0.20_acorn_gamma,512,0.6117,1.89257
+DIST,join_k100_c500,akr_t0.20_acorn_gamma,512,0.6117,454.6
+
+[1092.459 s] Done

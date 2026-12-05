@@ -1,0 +1,75 @@
+[0.196 s] /home/zjc/theta/dataset/vb_sift: Y=1000000 x 128, X=100 probes, k=10
+[0.198 s] per-query selectivity: min 0.0193%  mean 8.72%  max 24.1%
+[0.664 s] HNSW Y graph: cached (built in 286.4 s)
+ORDERCHK,vb_sift_k10,famst,F100_dna,0.1212
+[0.677 s] foundation-AMST: 1 orders (theta=0.050)
+[0.677 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_sift_k10,kruskal,0,0.0714
+ORDERCHK,vb_sift_k10,akr,0.000,0.0714
+ORDERCHK,vb_sift_k10,akr,0.005,0.0816
+ORDERCHK,vb_sift_k10,akr,0.010,0.0816
+ORDERCHK,vb_sift_k10,akr,0.020,0.0918
+ORDERCHK,vb_sift_k10,akr,0.030,0.0918
+ORDERCHK,vb_sift_k10,akr,0.050,0.1212
+ORDERCHK,vb_sift_k10,akr,0.100,0.1818
+ORDERCHK,vb_sift_k10,mst,1,0.0707
+ORDERCHK,vb_sift_k10,mst,2,0.1616
+ORDERCHK,vb_sift_k10,mst,5,0.2525
+ORDERCHK,vb_sift_k10,mst,10,0.3939
+ORDERCHK,vb_sift_k10,mst,20,0.4646
+ORDERCHK,vb_sift_k10,mst,50,0.5152
+ORDERCHK,vb_sift_k10,mst,100,0.5455
+ORDERCHK,vb_sift_k10,mst,200,0.5455
+[0.677 s] ef grids after clamp to k=10: post=8 pts, two-hop=8 pts
+
+=== vb_sift_k10  k=10  (VBASE only on one HNSW graph) ===
+PLOT,vb_sift_k10,vbase,16,1.0000,18.45974
+DIST,vb_sift_k10,vbase,16,1.0000,99482.3
+  vbase                      ef=16     recall 1.0000   18.4597 ms/probe    99482.3 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,16,1.0000,18.99655
+DIST,vb_sift_k10,kruskal_vbase,16,1.0000,99486.4
+  kruskal_vbase              ef=16     recall 1.0000   18.9966 ms/probe    99486.4 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,32,1.0000,22.29726
+DIST,vb_sift_k10,vbase,32,1.0000,112117.1
+  vbase                      ef=32     recall 1.0000   22.2973 ms/probe   112117.1 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,32,1.0000,22.42560
+DIST,vb_sift_k10,kruskal_vbase,32,1.0000,112121.3
+  kruskal_vbase              ef=32     recall 1.0000   22.4256 ms/probe   112121.3 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,64,1.0000,28.63769
+DIST,vb_sift_k10,vbase,64,1.0000,133546.0
+  vbase                      ef=64     recall 1.0000   28.6377 ms/probe   133546.0 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,64,1.0000,29.34990
+DIST,vb_sift_k10,kruskal_vbase,64,1.0000,133549.7
+  kruskal_vbase              ef=64     recall 1.0000   29.3499 ms/probe   133549.7 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,128,1.0000,40.57134
+DIST,vb_sift_k10,vbase,128,1.0000,169705.7
+  vbase                      ef=128    recall 1.0000   40.5713 ms/probe   169705.7 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,128,1.0000,40.41328
+DIST,vb_sift_k10,kruskal_vbase,128,1.0000,169709.0
+  kruskal_vbase              ef=128    recall 1.0000   40.4133 ms/probe   169709.0 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,256,1.0000,63.53192
+DIST,vb_sift_k10,vbase,256,1.0000,242180.5
+  vbase                      ef=256    recall 1.0000   63.5319 ms/probe   242180.5 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,256,1.0000,63.13734
+DIST,vb_sift_k10,kruskal_vbase,256,1.0000,242183.4
+  kruskal_vbase              ef=256    recall 1.0000   63.1373 ms/probe   242183.4 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,512,1.0000,88.81448
+DIST,vb_sift_k10,vbase,512,1.0000,313630.4
+  vbase                      ef=512    recall 1.0000   88.8145 ms/probe   313630.4 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,512,1.0000,89.63581
+DIST,vb_sift_k10,kruskal_vbase,512,1.0000,313632.6
+  kruskal_vbase              ef=512    recall 1.0000   89.6358 ms/probe   313632.6 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,1024,1.0000,107.63966
+DIST,vb_sift_k10,vbase,1024,1.0000,372234.0
+  vbase                      ef=1024   recall 1.0000  107.6397 ms/probe   372234.0 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,1024,1.0000,108.23586
+DIST,vb_sift_k10,kruskal_vbase,1024,1.0000,372235.8
+  kruskal_vbase              ef=1024   recall 1.0000  108.2359 ms/probe   372235.8 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,vbase,2048,1.0000,126.27454
+DIST,vb_sift_k10,vbase,2048,1.0000,431815.9
+  vbase                      ef=2048   recall 1.0000  126.2745 ms/probe   431815.9 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_sift_k10,kruskal_vbase,2048,1.0000,127.09752
+DIST,vb_sift_k10,kruskal_vbase,2048,1.0000,431816.5
+  kruskal_vbase              ef=2048   recall 1.0000  127.0975 ms/probe   431816.5 dist/probe  (term_cond=50, order 0.00 s)
+
+[302.742 s] Done

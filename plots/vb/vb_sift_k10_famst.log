@@ -1,0 +1,51 @@
+[0.205 s] /home/zjc/theta/dataset/vb_sift: Y=1000000 x 128, X=100 probes, k=10
+[0.207 s] per-query selectivity: min 0.0193%  mean 8.72%  max 24.1%
+[0.772 s] HNSW Y graph: cached (built in 286.4 s)
+ORDERCHK,vb_sift_k10,famst,F100_dna,0.1212
+[0.784 s] foundation-AMST: 1 orders (theta=0.050)
+[0.784 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_sift_k10,kruskal,0,0.0714
+ORDERCHK,vb_sift_k10,akr,0.000,0.0714
+ORDERCHK,vb_sift_k10,akr,0.005,0.0816
+ORDERCHK,vb_sift_k10,akr,0.010,0.0816
+ORDERCHK,vb_sift_k10,akr,0.020,0.0918
+ORDERCHK,vb_sift_k10,akr,0.030,0.0918
+ORDERCHK,vb_sift_k10,akr,0.050,0.1212
+ORDERCHK,vb_sift_k10,akr,0.100,0.1818
+ORDERCHK,vb_sift_k10,mst,1,0.0707
+ORDERCHK,vb_sift_k10,mst,2,0.1616
+ORDERCHK,vb_sift_k10,mst,5,0.2525
+ORDERCHK,vb_sift_k10,mst,10,0.3939
+ORDERCHK,vb_sift_k10,mst,20,0.4646
+ORDERCHK,vb_sift_k10,mst,50,0.5152
+ORDERCHK,vb_sift_k10,mst,100,0.5455
+ORDERCHK,vb_sift_k10,mst,200,0.5455
+[0.784 s] ef grids after clamp to k=10: post=8 pts, two-hop=8 pts
+
+=== vb_sift_k10  k=10  (all methods on one HNSW graph) ===
+PLOT,vb_sift_k10,famst_F100_dna,16,0.5690,0.14482
+DIST,vb_sift_k10,famst_F100_dna,16,0.5690,613.4
+  famst_F100_dna             ef=16     recall 0.5690    0.1448 ms/probe      613.4 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,32,0.6560,0.23983
+DIST,vb_sift_k10,famst_F100_dna,32,0.6560,910.6
+  famst_F100_dna             ef=32     recall 0.6560    0.2398 ms/probe      910.6 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,64,0.7350,0.46703
+DIST,vb_sift_k10,famst_F100_dna,64,0.7350,1447.3
+  famst_F100_dna             ef=64     recall 0.7350    0.4670 ms/probe     1447.3 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,128,0.7650,0.86951
+DIST,vb_sift_k10,famst_F100_dna,128,0.7650,2358.5
+  famst_F100_dna             ef=128    recall 0.7650    0.8695 ms/probe     2358.5 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,256,0.7810,1.72746
+DIST,vb_sift_k10,famst_F100_dna,256,0.7810,3794.1
+  famst_F100_dna             ef=256    recall 0.7810    1.7275 ms/probe     3794.1 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,512,0.7820,3.54613
+DIST,vb_sift_k10,famst_F100_dna,512,0.7820,5969.1
+  famst_F100_dna             ef=512    recall 0.7820    3.5461 ms/probe     5969.1 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,1024,0.7820,8.05672
+DIST,vb_sift_k10,famst_F100_dna,1024,0.7820,9101.0
+  famst_F100_dna             ef=1024   recall 0.7820    8.0567 ms/probe     9101.0 dist/probe  (order 0.00 s)
+PLOT,vb_sift_k10,famst_F100_dna,2048,0.7830,18.83014
+DIST,vb_sift_k10,famst_F100_dna,2048,0.7830,13366.6
+  famst_F100_dna             ef=2048   recall 0.7830   18.8301 ms/probe    13366.6 dist/probe  (order 0.00 s)
+
+[11.189 s] Done

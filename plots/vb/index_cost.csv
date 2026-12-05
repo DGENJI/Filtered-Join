@@ -1,0 +1,6 @@
+INDEX,vb_gist_k10,hnsw_Y,1546.513
+INDEX,vb_gist_k100,hnsw_Y,1546.513
+INDEX,vb_glove_k10,hnsw_Y,762.367
+INDEX,vb_glove_k100,hnsw_Y,762.367
+INDEX,vb_sift_k10,hnsw_Y,286.429
+INDEX,vb_sift_k100,hnsw_Y,286.429

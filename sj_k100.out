@@ -1,0 +1,106 @@
+=== prebuild (graphs + window orders; nothing here is timed) ===
+[0.098 s] base loaded (1000000 x 128)
+[0.387 s] HNSW Y graph: cached
+[0.388 s] ACORN-gamma g=2: cached
+[0.388 s] ACORN-gamma g=5: cached
+[0.388 s] ACORN-gamma g=10: cached
+[0.388 s] ACORN-gamma g=20: cached
+[0.388 s] ACORN-gamma g=64: cached
+[0.389 s] X = self (1000000 points)
+[0.400 s] Kruskal order: cached
+[0.400 s] AMST orders: all 8 cached
+
+[0.400 s] prebuild done for case 'self'
+
+=== sweep: 8 selectivities x k in 100, 9 methods ===
+
+===== SIFT x SIFT  k=100  nclass=2 (sel 50%)  04:00:08 =====
+[0.096 s] X=base(1000000) Y=base(1000000) k=100  sel=50.000% (nclass=2)  gamma=2  delta=2  efC=200
+[0.380 s] HNSW Y index loaded in 0.3 s (built in 286.4 s)
+[0.526 s] ACORN-gamma index loaded in 0.1 s (built in 55.5 s)
+[0.542 s] orders loaded: AMST same-label 75.0% (built 77.1 s) | Kruskal same-label 49.9% (built 2.5 s)
+[0.543 s] GT ready
+[0.545 s] ef grids: post=8 pts, acorn1=3 pts, acorn_gamma=3 pts
+--- index cost (graph = adjacency only; total adds the shared vectors; build times measured with OMP_NUM_THREADS=32) ---
+  HNSW over Y        build    286.4 s   graph    252.1 MB   total    748.0 MB
+  ACORN-g over Y     build     55.5 s   graph    324.5 MB   total    812.8 MB
+  MST order over X   build    77.10 s   graph      7.6 MB   total      7.6 MB
+  Kruskal order / X  build     2.45 s   graph      7.6 MB   total      7.6 MB
+=== self_k100_c2  sel=50.000%  gamma=2  delta=2 ===
+  hnsw_post              ef=200    recall 0.9618    0.3840 ms/pt       4181 dist/pt  (search 0.3840 + order 0.0000)
+  kruskal_post           ef=200    recall 0.9626    0.3160 ms/pt       4188 dist/pt  (search 0.3135 + order 0.0025)
+  mst_post               ef=200    recall 0.9630    0.3936 ms/pt       4191 dist/pt  (search 0.3165 + order 0.0771)
+  hnsw_post              ef=400    recall 0.9964    0.6899 ms/pt       7182 dist/pt  (search 0.6899 + order 0.0000)
+  kruskal_post           ef=400    recall 0.9966    0.5780 ms/pt       7187 dist/pt  (search 0.5756 + order 0.0025)
+  mst_post               ef=400    recall 0.9966    0.6551 ms/pt       7190 dist/pt  (search 0.5780 + order 0.0771)
+  hnsw_post              ef=800    recall 0.9995    1.2238 ms/pt      12196 dist/pt  (search 1.2238 + order 0.0000)
+  kruskal_post           ef=800    recall 0.9996    1.0454 ms/pt      12198 dist/pt  (search 1.0430 + order 0.0025)
+  mst_post               ef=800    recall 0.9996    1.1206 ms/pt      12200 dist/pt  (search 1.0435 + order 0.0771)
+  hnsw_post              ef=1000   recall 0.9997    1.4699 ms/pt      14417 dist/pt  (search 1.4699 + order 0.0000)
+  kruskal_post           ef=1000   recall 0.9997    1.2634 ms/pt      14419 dist/pt  (search 1.2609 + order 0.0025)
+  mst_post               ef=1000   recall 0.9997    1.3409 ms/pt      14420 dist/pt  (search 1.2638 + order 0.0771)
+  hnsw_post              ef=1300   recall 0.9998    1.8248 ms/pt      17514 dist/pt  (search 1.8248 + order 0.0000)
+  kruskal_post           ef=1300   recall 0.9998    1.5745 ms/pt      17515 dist/pt  (search 1.5721 + order 0.0025)
+  mst_post               ef=1300   recall 0.9998    1.6534 ms/pt      17517 dist/pt  (search 1.5763 + order 0.0771)
+  hnsw_post              ef=1500   recall 0.9999    2.0517 ms/pt      19456 dist/pt  (search 2.0517 + order 0.0000)
+  kruskal_post           ef=1500   recall 0.9999    1.7827 ms/pt      19457 dist/pt  (search 1.7803 + order 0.0025)
+  mst_post               ef=1500   recall 0.9999    1.8618 ms/pt      19458 dist/pt  (search 1.7847 + order 0.0771)
+  hnsw_post              ef=1800   recall 0.9999    2.3797 ms/pt      22222 dist/pt  (search 2.3797 + order 0.0000)
+  kruskal_post           ef=1800   recall 0.9999    2.2944 ms/pt      22223 dist/pt  (search 2.2920 + order 0.0025)
+  mst_post               ef=1800   recall 0.9999    2.9304 ms/pt      22224 dist/pt  (search 2.8533 + order 0.0771)
+  hnsw_post              ef=2000   recall 0.9999    3.2710 ms/pt      23984 dist/pt  (search 3.2710 + order 0.0000)
+  kruskal_post           ef=2000   recall 0.9999    2.5777 ms/pt      23984 dist/pt  (search 2.5753 + order 0.0025)
+  mst_post               ef=2000   recall 0.9999    2.6049 ms/pt      23985 dist/pt  (search 2.5278 + order 0.0771)
+  acorn1                 ef=100    recall 0.7770    1.0501 ms/pt       4958 dist/pt  (search 1.0501 + order 0.0000)
+  kruskal_acorn1         ef=100    recall 0.8059    1.1315 ms/pt       4875 dist/pt  (search 1.1291 + order 0.0025)
+  mst_acorn1             ef=100    recall 0.8071    1.2171 ms/pt       4883 dist/pt  (search 1.1400 + order 0.0771)
+  acorn1                 ef=128    recall 0.8245    1.5936 ms/pt       5978 dist/pt  (search 1.5936 + order 0.0000)
+  kruskal_acorn1         ef=128    recall 0.8476    1.4816 ms/pt       5915 dist/pt  (search 1.4792 + order 0.0025)
+  mst_acorn1             ef=128    recall 0.8471    1.5850 ms/pt       5929 dist/pt  (search 1.5079 + order 0.0771)
+  acorn1                 ef=256    recall 0.9222    3.3887 ms/pt      10134 dist/pt  (search 3.3887 + order 0.0000)
+  kruskal_acorn1         ef=256    recall 0.9329    3.3640 ms/pt      10068 dist/pt  (search 3.3616 + order 0.0025)
+  mst_acorn1             ef=256    recall 0.9332    3.4403 ms/pt      10111 dist/pt  (search 3.3632 + order 0.0771)
+  acorn_gamma            ef=100    recall 0.9201    0.7742 ms/pt       3201 dist/pt  (search 0.7742 + order 0.0000)
+  kruskal_acorn_gamma    ef=100    recall 0.9225    0.6866 ms/pt       3150 dist/pt  (search 0.6842 + order 0.0025)
+  mst_acorn_gamma        ef=100    recall 0.9241    0.7595 ms/pt       3128 dist/pt  (search 0.6824 + order 0.0771)
+  acorn_gamma            ef=128    recall 0.9378    0.8705 ms/pt       3846 dist/pt  (search 0.8705 + order 0.0000)
+  kruskal_acorn_gamma    ef=128    recall 0.9406    0.6797 ms/pt       3796 dist/pt  (search 0.6772 + order 0.0025)
+  mst_acorn_gamma        ef=128    recall 0.9411    0.7313 ms/pt       3778 dist/pt  (search 0.6542 + order 0.0771)
+  acorn_gamma            ef=256    recall 0.9727    1.4005 ms/pt       6439 dist/pt  (search 1.4005 + order 0.0000)
+  kruskal_acorn_gamma    ef=256    recall 0.9742    1.2392 ms/pt       6374 dist/pt  (search 1.2367 + order 0.0025)
+  mst_acorn_gamma        ef=256    recall 0.9741    1.3287 ms/pt       6374 dist/pt  (search 1.2516 + order 0.0771)
+[62922.630 s] Done
+----- done in 62924 s (42 rows) -----
+
+===== SIFT x SIFT  k=100  nclass=5 (sel 20%)  21:28:52 =====
+[1.954 s] X=base(1000000) Y=base(1000000) k=100  sel=20.000% (nclass=5)  gamma=5  delta=5  efC=200
+[4.920 s] HNSW Y index loaded in 3.0 s (built in 286.4 s)
+[7.033 s] ACORN-gamma index loaded in 2.1 s (built in 103.9 s)
+[7.074 s] orders loaded: AMST same-label 67.3% (built 77.1 s) | Kruskal same-label 20.0% (built 2.5 s)
+[7.075 s] GT ready
+[7.080 s] ef grids: post=8 pts, acorn1=3 pts, acorn_gamma=3 pts
+--- index cost (graph = adjacency only; total adds the shared vectors; build times measured with OMP_NUM_THREADS=32) ---
+  HNSW over Y        build    286.4 s   graph    252.1 MB   total    748.0 MB
+  ACORN-g over Y     build    103.9 s   graph    336.3 MB   total    824.6 MB
+  MST order over X   build    77.10 s   graph      7.6 MB   total      7.6 MB
+  Kruskal order / X  build     2.45 s   graph      7.6 MB   total      7.6 MB
+=== self_k100_c5  sel=20.000%  gamma=5  delta=5 ===
+  hnsw_post              ef=200    recall 0.4088    0.4951 ms/pt       4181 dist/pt  (search 0.4951 + order 0.0000)
+  kruskal_post           ef=200    recall 0.4088    0.4188 ms/pt       4179 dist/pt  (search 0.4163 + order 0.0025)
+  mst_post               ef=200    recall 0.4093    0.4991 ms/pt       4181 dist/pt  (search 0.4220 + order 0.0771)
+  hnsw_post              ef=400    recall 0.8099    0.8723 ms/pt       7182 dist/pt  (search 0.8723 + order 0.0000)
+  kruskal_post           ef=400    recall 0.8098    0.7676 ms/pt       7189 dist/pt  (search 0.7652 + order 0.0025)
+  mst_post               ef=400    recall 0.8102    0.8571 ms/pt       7193 dist/pt  (search 0.7800 + order 0.0771)
+  hnsw_post              ef=800    recall 0.9975    1.5809 ms/pt      12196 dist/pt  (search 1.5809 + order 0.0000)
+  kruskal_post           ef=800    recall 0.9975    1.4202 ms/pt      12201 dist/pt  (search 1.4177 + order 0.0025)
+  mst_post               ef=800    recall 0.9976    1.4941 ms/pt      12205 dist/pt  (search 1.4170 + order 0.0771)
+  hnsw_post              ef=1000   recall 0.9984    1.7569 ms/pt      14417 dist/pt  (search 1.7569 + order 0.0000)
+  kruskal_post           ef=1000   recall 0.9985    1.4431 ms/pt      14421 dist/pt  (search 1.4406 + order 0.0025)
+  mst_post               ef=1000   recall 0.9985    1.6533 ms/pt      14424 dist/pt  (search 1.5762 + order 0.0771)
+  hnsw_post              ef=1300   recall 0.9993    2.1865 ms/pt      17514 dist/pt  (search 2.1865 + order 0.0000)
+  kruskal_post           ef=1300   recall 0.9993    1.9968 ms/pt      17517 dist/pt  (search 1.9943 + order 0.0025)
+  mst_post               ef=1300   recall 0.9993    1.7215 ms/pt      17520 dist/pt  (search 1.6444 + order 0.0771)
+  hnsw_post              ef=1500   recall 0.9995    2.0543 ms/pt      19456 dist/pt  (search 2.0543 + order 0.0000)
+  kruskal_post           ef=1500   recall 0.9995    1.7818 ms/pt      19459 dist/pt  (search 1.7793 + order 0.0025)
+  mst_post               ef=1500   recall 0.9995    1.8617 ms/pt      19461 dist/pt  (search 1.7846 + order 0.0771)
+  hnsw_post              ef=1800   recall 0.9997    2.3795 ms/pt      22222 dist/pt  (search 2.3795 + order 0.0000)

@@ -1,5 +1,16 @@
 
 
+SimJoin — approximate similarity join (SIGMOD '25)
+==================================================
+
+`simjoin.cpp` replicates the SimJoin algorithm on the header-only hnswlib HNSW
+(ε-join, k-join, filtered k-join vs. a selection-based HNSW baseline). It is not a
+Faiss demo — it reuses `bench_utils.h` / `hybrid_hnsw.h` only. **See `SIMJOIN.md`
+for the full handoff guide: file map, build/run, confirmed results, the fixed
+reuse-collapse bug, and the pending latent bug in the filtered path.** Results and
+plot scripts live in `../plots/`, one folder per study (see `../plots/README.md`).
+
+
 Demos for a few Faiss functionalities
 =====================================
 

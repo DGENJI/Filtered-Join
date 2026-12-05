@@ -1,0 +1,217 @@
+[1.521 s] /home/zjc/theta/dataset/vb_gist: Y=1000000 x 960, X=100 probes, k=10
+[1.523 s] per-query selectivity: min 0.0167%  mean 8.67%  max 24.1%
+[3.516 s] HNSW Y graph: cached (built in 1546.5 s)
+[3.529 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_gist_k10,kruskal,0,0.1212
+ORDERCHK,vb_gist_k10,akr,0.000,0.1212
+ORDERCHK,vb_gist_k10,akr,0.005,0.1616
+ORDERCHK,vb_gist_k10,akr,0.010,0.1616
+ORDERCHK,vb_gist_k10,akr,0.020,0.1616
+ORDERCHK,vb_gist_k10,akr,0.030,0.1717
+ORDERCHK,vb_gist_k10,akr,0.050,0.2020
+ORDERCHK,vb_gist_k10,akr,0.100,0.2323
+ORDERCHK,vb_gist_k10,mst,1,0.1111
+ORDERCHK,vb_gist_k10,mst,2,0.2121
+ORDERCHK,vb_gist_k10,mst,5,0.2929
+ORDERCHK,vb_gist_k10,mst,10,0.3636
+ORDERCHK,vb_gist_k10,mst,20,0.4444
+ORDERCHK,vb_gist_k10,mst,50,0.5758
+ORDERCHK,vb_gist_k10,mst,100,0.6061
+ORDERCHK,vb_gist_k10,mst,200,0.6061
+[3.529 s] ef grids after clamp to k=10: post=8 pts, two-hop=8 pts
+
+=== vb_gist_k10  k=10  (all methods on one HNSW graph) ===
+PLOT,vb_gist_k10,oneshot_d1,16,0.4430,0.37982
+DIST,vb_gist_k10,oneshot_d1,16,0.4430,808.8
+  oneshot_d1                 ef=16     recall 0.4430    0.3798 ms/probe      808.8 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,16,0.3970,0.39210
+DIST,vb_gist_k10,oneshot_d2,16,0.3970,897.1
+  oneshot_d2                 ef=16     recall 0.3970    0.3921 ms/probe      897.1 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,16,0.3460,0.38704
+DIST,vb_gist_k10,oneshot_d5,16,0.3460,933.0
+  oneshot_d5                 ef=16     recall 0.3460    0.3870 ms/probe      933.0 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,16,0.3190,0.44112
+DIST,vb_gist_k10,oneshot_d10,16,0.3190,1085.0
+  oneshot_d10                ef=16     recall 0.3190    0.4411 ms/probe     1085.0 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,16,0.2700,0.46582
+DIST,vb_gist_k10,oneshot_d20,16,0.2700,1113.3
+  oneshot_d20                ef=16     recall 0.2700    0.4658 ms/probe     1113.3 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,16,0.1950,0.36349
+DIST,vb_gist_k10,oneshot_d50,16,0.1950,902.9
+  oneshot_d50                ef=16     recall 0.1950    0.3635 ms/probe      902.9 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,16,0.1680,0.35227
+DIST,vb_gist_k10,oneshot_d100,16,0.1680,895.9
+  oneshot_d100               ef=16     recall 0.1680    0.3523 ms/probe      895.9 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,16,0.1680,0.35822
+DIST,vb_gist_k10,oneshot_d200,16,0.1680,895.9
+  oneshot_d200               ef=16     recall 0.1680    0.3582 ms/probe      895.9 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,32,0.5430,0.52972
+DIST,vb_gist_k10,oneshot_d1,32,0.5430,1049.3
+  oneshot_d1                 ef=32     recall 0.5430    0.5297 ms/probe     1049.3 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,32,0.4870,0.52244
+DIST,vb_gist_k10,oneshot_d2,32,0.4870,1070.6
+  oneshot_d2                 ef=32     recall 0.4870    0.5224 ms/probe     1070.6 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,32,0.4300,0.50305
+DIST,vb_gist_k10,oneshot_d5,32,0.4300,1078.8
+  oneshot_d5                 ef=32     recall 0.4300    0.5030 ms/probe     1078.8 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,32,0.3810,0.53990
+DIST,vb_gist_k10,oneshot_d10,32,0.3810,1193.7
+  oneshot_d10                ef=32     recall 0.3810    0.5399 ms/probe     1193.7 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,32,0.3210,0.51932
+DIST,vb_gist_k10,oneshot_d20,32,0.3210,1188.8
+  oneshot_d20                ef=32     recall 0.3210    0.5193 ms/probe     1188.8 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,32,0.2290,0.40554
+DIST,vb_gist_k10,oneshot_d50,32,0.2290,950.5
+  oneshot_d50                ef=32     recall 0.2290    0.4055 ms/probe      950.5 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,32,0.2010,0.39905
+DIST,vb_gist_k10,oneshot_d100,32,0.2010,939.4
+  oneshot_d100               ef=32     recall 0.2010    0.3991 ms/probe      939.4 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,32,0.2010,0.40686
+DIST,vb_gist_k10,oneshot_d200,32,0.2010,939.4
+  oneshot_d200               ef=32     recall 0.2010    0.4069 ms/probe      939.4 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,64,0.6230,0.85885
+DIST,vb_gist_k10,oneshot_d1,64,0.6230,1500.9
+  oneshot_d1                 ef=64     recall 0.6230    0.8589 ms/probe     1500.9 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,64,0.5500,0.78216
+DIST,vb_gist_k10,oneshot_d2,64,0.5500,1394.2
+  oneshot_d2                 ef=64     recall 0.5500    0.7822 ms/probe     1394.2 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,64,0.4780,0.71271
+DIST,vb_gist_k10,oneshot_d5,64,0.4780,1325.0
+  oneshot_d5                 ef=64     recall 0.4780    0.7127 ms/probe     1325.0 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,64,0.4330,0.71161
+DIST,vb_gist_k10,oneshot_d10,64,0.4330,1372.0
+  oneshot_d10                ef=64     recall 0.4330    0.7116 ms/probe     1372.0 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,64,0.3640,0.66302
+DIST,vb_gist_k10,oneshot_d20,64,0.3640,1320.5
+  oneshot_d20                ef=64     recall 0.3640    0.6630 ms/probe     1320.5 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,64,0.2500,0.50268
+DIST,vb_gist_k10,oneshot_d50,64,0.2500,1021.2
+  oneshot_d50                ef=64     recall 0.2500    0.5027 ms/probe     1021.2 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,64,0.2200,0.48142
+DIST,vb_gist_k10,oneshot_d100,64,0.2200,1003.0
+  oneshot_d100               ef=64     recall 0.2200    0.4814 ms/probe     1003.0 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,64,0.2200,0.48648
+DIST,vb_gist_k10,oneshot_d200,64,0.2200,1003.0
+  oneshot_d200               ef=64     recall 0.2200    0.4865 ms/probe     1003.0 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,128,0.6820,1.43585
+DIST,vb_gist_k10,oneshot_d1,128,0.6820,2268.8
+  oneshot_d1                 ef=128    recall 0.6820    1.4358 ms/probe     2268.8 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,128,0.5980,1.26024
+DIST,vb_gist_k10,oneshot_d2,128,0.5980,1959.8
+  oneshot_d2                 ef=128    recall 0.5980    1.2602 ms/probe     1959.8 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,128,0.5220,1.12049
+DIST,vb_gist_k10,oneshot_d5,128,0.5220,1739.2
+  oneshot_d5                 ef=128    recall 0.5220    1.1205 ms/probe     1739.2 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,128,0.4680,1.03956
+DIST,vb_gist_k10,oneshot_d10,128,0.4680,1685.7
+  oneshot_d10                ef=128    recall 0.4680    1.0396 ms/probe     1685.7 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,128,0.3940,0.92083
+DIST,vb_gist_k10,oneshot_d20,128,0.3940,1566.0
+  oneshot_d20                ef=128    recall 0.3940    0.9208 ms/probe     1566.0 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,128,0.2710,0.67282
+DIST,vb_gist_k10,oneshot_d50,128,0.2710,1140.8
+  oneshot_d50                ef=128    recall 0.2710    0.6728 ms/probe     1140.8 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,128,0.2410,0.63450
+DIST,vb_gist_k10,oneshot_d100,128,0.2410,1108.1
+  oneshot_d100               ef=128    recall 0.2410    0.6345 ms/probe     1108.1 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,128,0.2410,0.63757
+DIST,vb_gist_k10,oneshot_d200,128,0.2410,1108.1
+  oneshot_d200               ef=128    recall 0.2410    0.6376 ms/probe     1108.1 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,256,0.7140,2.61581
+DIST,vb_gist_k10,oneshot_d1,256,0.7140,3532.8
+  oneshot_d1                 ef=256    recall 0.7140    2.6158 ms/probe     3532.8 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,256,0.6270,2.18984
+DIST,vb_gist_k10,oneshot_d2,256,0.6270,2881.9
+  oneshot_d2                 ef=256    recall 0.6270    2.1898 ms/probe     2881.9 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,256,0.5510,1.86816
+DIST,vb_gist_k10,oneshot_d5,256,0.5510,2380.6
+  oneshot_d5                 ef=256    recall 0.5510    1.8682 ms/probe     2380.6 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,256,0.4960,1.63784
+DIST,vb_gist_k10,oneshot_d10,256,0.4960,2194.7
+  oneshot_d10                ef=256    recall 0.4960    1.6378 ms/probe     2194.7 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,256,0.4210,1.40478
+DIST,vb_gist_k10,oneshot_d20,256,0.4210,1958.2
+  oneshot_d20                ef=256    recall 0.4210    1.4048 ms/probe     1958.2 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,256,0.2830,0.96653
+DIST,vb_gist_k10,oneshot_d50,256,0.2830,1324.3
+  oneshot_d50                ef=256    recall 0.2830    0.9665 ms/probe     1324.3 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,256,0.2530,0.89329
+DIST,vb_gist_k10,oneshot_d100,256,0.2530,1271.0
+  oneshot_d100               ef=256    recall 0.2530    0.8933 ms/probe     1271.0 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,256,0.2530,0.91342
+DIST,vb_gist_k10,oneshot_d200,256,0.2530,1271.0
+  oneshot_d200               ef=256    recall 0.2530    0.9134 ms/probe     1271.0 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,512,0.7300,5.06909
+DIST,vb_gist_k10,oneshot_d1,512,0.7300,5505.4
+  oneshot_d1                 ef=512    recall 0.7300    5.0691 ms/probe     5505.4 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,512,0.6400,4.12618
+DIST,vb_gist_k10,oneshot_d2,512,0.6400,4298.5
+  oneshot_d2                 ef=512    recall 0.6400    4.1262 ms/probe     4298.5 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,512,0.5640,3.32625
+DIST,vb_gist_k10,oneshot_d5,512,0.5640,3358.2
+  oneshot_d5                 ef=512    recall 0.5640    3.3263 ms/probe     3358.2 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,512,0.5090,2.91271
+DIST,vb_gist_k10,oneshot_d10,512,0.5090,2959.9
+  oneshot_d10                ef=512    recall 0.5090    2.9127 ms/probe     2959.9 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,512,0.4330,2.41313
+DIST,vb_gist_k10,oneshot_d20,512,0.4330,2544.4
+  oneshot_d20                ef=512    recall 0.4330    2.4131 ms/probe     2544.4 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,512,0.2880,1.53530
+DIST,vb_gist_k10,oneshot_d50,512,0.2880,1599.2
+  oneshot_d50                ef=512    recall 0.2880    1.5353 ms/probe     1599.2 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,512,0.2580,1.42985
+DIST,vb_gist_k10,oneshot_d100,512,0.2580,1511.7
+  oneshot_d100               ef=512    recall 0.2580    1.4298 ms/probe     1511.7 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,512,0.2580,1.43203
+DIST,vb_gist_k10,oneshot_d200,512,0.2580,1511.7
+  oneshot_d200               ef=512    recall 0.2580    1.4320 ms/probe     1511.7 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,1024,0.7350,9.85682
+DIST,vb_gist_k10,oneshot_d1,1024,0.7350,8357.4
+  oneshot_d1                 ef=1024   recall 0.7350    9.8568 ms/probe     8357.4 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,1024,0.6430,7.89538
+DIST,vb_gist_k10,oneshot_d2,1024,0.6430,6313.5
+  oneshot_d2                 ef=1024   recall 0.6430    7.8954 ms/probe     6313.5 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,1024,0.5660,6.19552
+DIST,vb_gist_k10,oneshot_d5,1024,0.5660,4743.6
+  oneshot_d5                 ef=1024   recall 0.5660    6.1955 ms/probe     4743.6 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,1024,0.5130,5.31926
+DIST,vb_gist_k10,oneshot_d10,1024,0.5130,4041.6
+  oneshot_d10                ef=1024   recall 0.5130    5.3193 ms/probe     4041.6 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,1024,0.4370,4.35491
+DIST,vb_gist_k10,oneshot_d20,1024,0.4370,3379.3
+  oneshot_d20                ef=1024   recall 0.4370    4.3549 ms/probe     3379.3 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,1024,0.2890,2.63052
+DIST,vb_gist_k10,oneshot_d50,1024,0.2890,1994.3
+  oneshot_d50                ef=1024   recall 0.2890    2.6305 ms/probe     1994.3 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,1024,0.2590,2.38473
+DIST,vb_gist_k10,oneshot_d100,1024,0.2590,1854.1
+  oneshot_d100               ef=1024   recall 0.2590    2.3847 ms/probe     1854.1 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,1024,0.2590,2.35475
+DIST,vb_gist_k10,oneshot_d200,1024,0.2590,1854.1
+  oneshot_d200               ef=1024   recall 0.2590    2.3548 ms/probe     1854.1 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d1,2048,0.7370,20.58609
+DIST,vb_gist_k10,oneshot_d1,2048,0.7370,12345.2
+  oneshot_d1                 ef=2048   recall 0.7370   20.5861 ms/probe    12345.2 dist/probe  (one-shot on 11.0% of probes)
+PLOT,vb_gist_k10,oneshot_d2,2048,0.6450,16.08988
+DIST,vb_gist_k10,oneshot_d2,2048,0.6450,9092.9
+  oneshot_d2                 ef=2048   recall 0.6450   16.0899 ms/probe     9092.9 dist/probe  (one-shot on 21.0% of probes)
+PLOT,vb_gist_k10,oneshot_d5,2048,0.5680,12.48415
+DIST,vb_gist_k10,oneshot_d5,2048,0.5680,6626.8
+  oneshot_d5                 ef=2048   recall 0.5680   12.4841 ms/probe     6626.8 dist/probe  (one-shot on 29.0% of probes)
+PLOT,vb_gist_k10,oneshot_d10,2048,0.5150,10.56860
+DIST,vb_gist_k10,oneshot_d10,2048,0.5150,5501.6
+  oneshot_d10                ef=2048   recall 0.5150   10.5686 ms/probe     5501.6 dist/probe  (one-shot on 36.0% of probes)
+PLOT,vb_gist_k10,oneshot_d20,2048,0.4390,8.42925
+DIST,vb_gist_k10,oneshot_d20,2048,0.4390,4500.7
+  oneshot_d20                ef=2048   recall 0.4390    8.4293 ms/probe     4500.7 dist/probe  (one-shot on 44.0% of probes)
+PLOT,vb_gist_k10,oneshot_d50,2048,0.2900,4.92270
+DIST,vb_gist_k10,oneshot_d50,2048,0.2900,2527.0
+  oneshot_d50                ef=2048   recall 0.2900    4.9227 ms/probe     2527.0 dist/probe  (one-shot on 57.0% of probes)
+PLOT,vb_gist_k10,oneshot_d100,2048,0.2600,4.27474
+DIST,vb_gist_k10,oneshot_d100,2048,0.2600,2305.8
+  oneshot_d100               ef=2048   recall 0.2600    4.2747 ms/probe     2305.8 dist/probe  (one-shot on 60.0% of probes)
+PLOT,vb_gist_k10,oneshot_d200,2048,0.2600,4.26443
+DIST,vb_gist_k10,oneshot_d200,2048,0.2600,2305.8
+  oneshot_d200               ef=2048   recall 0.2600    4.2644 ms/probe     2305.8 dist/probe  (one-shot on 60.0% of probes)
+
+[57.219 s] Done

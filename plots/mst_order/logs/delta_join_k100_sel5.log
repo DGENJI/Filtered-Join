@@ -1,0 +1,72 @@
+[0.209 s] X = query (10000 x 128), Y = base (1000000), PER-POINT predicate attr==label(x), 20 classes (~5.0% each)
+[54.391 s] built Y index (1000000 pts)
+[54.564 s] Kruskal order: same-label parents 5.1%, index build 0.17 s + order 0.01 s = 0.17 s
+[55.309 s] brute-forced per-probe filtered GT for 1000 probes
+[55.607 s] incremental MST: delta=1 efC=40 -> same-label parents 5.2% (518 by label, 9481 fallback), mean parent dist 257.9, build 0.30 s (of which MST 0.14 s), entry-point attach 0.0007 s (root x9493, y0 label 4)
+MSTQ,join,1,0.0518,257.89,0.297
+
+=== join_k100_sel5_d1  post  k=100 ef=2048 (|X|=10000, |Y|=1000000) ===
+  hnsw_post        recall 0.9550  22.602 s (2.2602 ms/pt)
+  kruskal_post     recall 0.9551  21.342 s (2.1342 ms/pt)  speedup 1.06x  [join 21.168 + order 0.174, same-label slides 5.1%]
+  mst_post         recall 0.9551  21.997 s (2.1997 ms/pt)  speedup 1.03x  [join 21.699 + order 0.297, same-label slides 5.2%]
+PLOT,join_k100_sel5_d1,hnsw_post,2048,0.9550,2.26020
+PLOT,join_k100_sel5_d1,kruskal_post,2048,0.9551,2.13421
+PLOT,join_k100_sel5_d1,mst_post,2048,0.9551,2.19966
+PLOTJ,join_k100_sel5_d1,kruskal_post,2048,0.9551,2.11685
+PLOTJ,join_k100_sel5_d1,mst_post,2048,0.9551,2.16994
+
+=== join_k100_sel5_d1  acorn  k=100 ef=512 (|X|=10000, |Y|=1000000) ===
+  acorn            recall 0.9750  27.763 s (2.7763 ms/pt)
+  kruskal_acorn    recall 0.9797  26.322 s (2.6322 ms/pt)  speedup 1.05x  [join 26.148 + order 0.174, same-label slides 5.1%]
+  mst_acorn        recall 0.9792  26.396 s (2.6396 ms/pt)  speedup 1.05x  [join 26.099 + order 0.297, same-label slides 5.2%]
+PLOT,join_k100_sel5_d1,acorn,512,0.9750,2.77630
+PLOT,join_k100_sel5_d1,kruskal_acorn,512,0.9797,2.63217
+PLOT,join_k100_sel5_d1,mst_acorn,512,0.9792,2.63961
+PLOTJ,join_k100_sel5_d1,kruskal_acorn,512,0.9797,2.61481
+PLOTJ,join_k100_sel5_d1,mst_acorn,512,0.9792,2.60989
+[201.416 s] incremental MST: delta=8 efC=40 -> same-label parents 34.0% (3402 by label, 6597 fallback), mean parent dist 266.3, build 0.30 s (of which MST 0.14 s), entry-point attach 0.0006 s (root x8326, y0 label 4)
+MSTQ,join,8,0.3402,266.28,0.300
+
+=== join_k100_sel5_d8  post  k=100 ef=2048 (|X|=10000, |Y|=1000000) ===
+  hnsw_post        recall 0.9550  22.406 s (2.2406 ms/pt)
+  kruskal_post     recall 0.9551  21.339 s (2.1339 ms/pt)  speedup 1.05x  [join 21.166 + order 0.174, same-label slides 5.1%]
+  mst_post         recall 0.9556  21.390 s (2.1390 ms/pt)  speedup 1.05x  [join 21.090 + order 0.300, same-label slides 34.0%]
+PLOT,join_k100_sel5_d8,hnsw_post,2048,0.9550,2.24060
+PLOT,join_k100_sel5_d8,kruskal_post,2048,0.9551,2.13394
+PLOT,join_k100_sel5_d8,mst_post,2048,0.9556,2.13898
+PLOTJ,join_k100_sel5_d8,kruskal_post,2048,0.9551,2.11658
+PLOTJ,join_k100_sel5_d8,mst_post,2048,0.9556,2.10901
+
+=== join_k100_sel5_d8  acorn  k=100 ef=512 (|X|=10000, |Y|=1000000) ===
+  acorn            recall 0.9750  26.974 s (2.6974 ms/pt)
+  kruskal_acorn    recall 0.9797  26.027 s (2.6027 ms/pt)  speedup 1.04x  [join 25.854 + order 0.174, same-label slides 5.1%]
+  mst_acorn        recall 0.9786  26.597 s (2.6597 ms/pt)  speedup 1.01x  [join 26.297 + order 0.300, same-label slides 34.0%]
+PLOT,join_k100_sel5_d8,acorn,512,0.9750,2.69742
+PLOT,join_k100_sel5_d8,kruskal_acorn,512,0.9797,2.60275
+PLOT,join_k100_sel5_d8,mst_acorn,512,0.9786,2.65967
+PLOTJ,join_k100_sel5_d8,kruskal_acorn,512,0.9797,2.58538
+PLOTJ,join_k100_sel5_d8,mst_acorn,512,0.9786,2.62969
+[345.549 s] incremental MST: delta=32 efC=40 -> same-label parents 80.0% (8000 by label, 1999 fallback), mean parent dist 292.2, build 0.32 s (of which MST 0.15 s), entry-point attach 0.0005 s (root x8326, y0 label 4)
+MSTQ,join,32,0.8001,292.18,0.317
+
+=== join_k100_sel5_d32  post  k=100 ef=2048 (|X|=10000, |Y|=1000000) ===
+  hnsw_post        recall 0.9550  22.699 s (2.2699 ms/pt)
+  kruskal_post     recall 0.9551  21.321 s (2.1321 ms/pt)  speedup 1.06x  [join 21.147 + order 0.174, same-label slides 5.1%]
+  mst_post         recall 0.9561  21.956 s (2.1956 ms/pt)  speedup 1.03x  [join 21.639 + order 0.317, same-label slides 80.0%]
+PLOT,join_k100_sel5_d32,hnsw_post,2048,0.9550,2.26993
+PLOT,join_k100_sel5_d32,kruskal_post,2048,0.9551,2.13207
+PLOT,join_k100_sel5_d32,mst_post,2048,0.9561,2.19556
+PLOTJ,join_k100_sel5_d32,kruskal_post,2048,0.9551,2.11470
+PLOTJ,join_k100_sel5_d32,mst_post,2048,0.9561,2.16390
+
+=== join_k100_sel5_d32  acorn  k=100 ef=512 (|X|=10000, |Y|=1000000) ===
+  acorn            recall 0.9750  27.428 s (2.7428 ms/pt)
+  kruskal_acorn    recall 0.9797  26.238 s (2.6238 ms/pt)  speedup 1.05x  [join 26.064 + order 0.174, same-label slides 5.1%]
+  mst_acorn        recall 0.9768  27.123 s (2.7123 ms/pt)  speedup 1.01x  [join 26.806 + order 0.317, same-label slides 80.0%]
+PLOT,join_k100_sel5_d32,acorn,512,0.9750,2.74279
+PLOT,join_k100_sel5_d32,kruskal_acorn,512,0.9797,2.62379
+PLOT,join_k100_sel5_d32,mst_acorn,512,0.9768,2.71230
+PLOTJ,join_k100_sel5_d32,kruskal_acorn,512,0.9797,2.60643
+PLOTJ,join_k100_sel5_d32,mst_acorn,512,0.9768,2.68064
+
+[491.362 s] Done

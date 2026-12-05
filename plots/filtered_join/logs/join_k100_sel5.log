@@ -1,0 +1,67 @@
+[0.460 s] X = query (10000 x 128), Y = base (1000000)
+[122.606 s] Built HNSW over Y (1000000 pts) and X order graph (10000 pts, own index, build 0.310 s)
+[122.620 s] window order: 10000 of 10000 points ordered, y0-children=1
+[122.634 s] filtered join: /home/zjc/theta/dataset/sift/attr_20/sift_base_attr_20.ivecs, attr==1, selectivity = 4.99% (49920/1000000 of Y)
+[122.634 s] loaded cached filtered top-100 GT (/home/zjc/theta/dataset/sift/gt_cache/filt_join_nx10000_ny1000000_C20c1_k100_nq1000.ivecs)
+
+=== post_join_k100_sel5  k=100 ef=512  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  hnsw_post                  recall = 0.2562  join = 11.894 s  (1.1894 ms/pt)
+  simjoin_post               recall = 0.2574  join = 11.936 s  (1.1936 ms/pt)  speedup 1.00x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,post_join_k100_sel5,hnsw_post,512,0.2562,1.18941
+PLOT,post_join_k100_sel5,simjoin_post,512,0.2574,1.19360
+
+=== acorn_join_k100_sel5  k=100 ef=128  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  acorn                      recall = 0.8766  join = 10.398 s  (1.0398 ms/pt)
+  simjoin_acorn              recall = 0.8927  join = 9.635 s  (0.9635 ms/pt)  speedup 1.08x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,acorn_join_k100_sel5,acorn,128,0.8766,1.03985
+PLOT,acorn_join_k100_sel5,simjoin_acorn,128,0.8927,0.96348
+
+=== post_join_k100_sel5  k=100 ef=1024  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  hnsw_post                  recall = 0.5123  join = 21.817 s  (2.1817 ms/pt)
+  simjoin_post               recall = 0.5142  join = 21.319 s  (2.1319 ms/pt)  speedup 1.02x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,post_join_k100_sel5,hnsw_post,1024,0.5123,2.18175
+PLOT,post_join_k100_sel5,simjoin_post,1024,0.5142,2.13193
+
+=== acorn_join_k100_sel5  k=100 ef=256  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  acorn                      recall = 0.9428  join = 21.080 s  (2.1080 ms/pt)
+  simjoin_acorn              recall = 0.9502  join = 20.462 s  (2.0462 ms/pt)  speedup 1.03x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,acorn_join_k100_sel5,acorn,256,0.9428,2.10799
+PLOT,acorn_join_k100_sel5,simjoin_acorn,256,0.9502,2.04621
+
+=== post_join_k100_sel5  k=100 ef=2048  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  hnsw_post                  recall = 0.9577  join = 36.722 s  (3.6722 ms/pt)
+  simjoin_post               recall = 0.9604  join = 36.141 s  (3.6141 ms/pt)  speedup 1.02x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,post_join_k100_sel5,hnsw_post,2048,0.9577,3.67221
+PLOT,post_join_k100_sel5,simjoin_post,2048,0.9604,3.61413
+
+=== acorn_join_k100_sel5  k=100 ef=512  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  acorn                      recall = 0.9737  join = 45.747 s  (4.5747 ms/pt)
+  simjoin_acorn              recall = 0.9777  join = 43.641 s  (4.3641 ms/pt)  speedup 1.05x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,acorn_join_k100_sel5,acorn,512,0.9737,4.57469
+PLOT,acorn_join_k100_sel5,simjoin_acorn,512,0.9777,4.36407
+
+=== post_join_k100_sel5  k=100 ef=4096  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  hnsw_post                  recall = 0.9946  join = 61.717 s  (6.1717 ms/pt)
+  simjoin_post               recall = 0.9951  join = 59.495 s  (5.9495 ms/pt)  speedup 1.04x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,post_join_k100_sel5,hnsw_post,4096,0.9946,6.17167
+PLOT,post_join_k100_sel5,simjoin_post,4096,0.9951,5.94951
+
+=== acorn_join_k100_sel5  k=100 ef=1024  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  acorn                      recall = 0.9863  join = 84.134 s  (8.4134 ms/pt)
+  simjoin_acorn              recall = 0.9890  join = 81.235 s  (8.1235 ms/pt)  speedup 1.04x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,acorn_join_k100_sel5,acorn,1024,0.9863,8.41344
+PLOT,acorn_join_k100_sel5,simjoin_acorn,1024,0.9890,8.12351
+
+=== post_join_k100_sel5  k=100 ef=8192  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  hnsw_post                  recall = 0.9986  join = 98.536 s  (9.8536 ms/pt)
+  simjoin_post               recall = 0.9987  join = 101.020 s  (10.1020 ms/pt)  speedup 0.98x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,post_join_k100_sel5,hnsw_post,8192,0.9986,9.85364
+PLOT,post_join_k100_sel5,simjoin_post,8192,0.9987,10.10204
+
+=== acorn_join_k100_sel5  k=100 ef=2048  (|X|=10000, |Y|=1000000, sel=4.99%) ===
+  acorn                      recall = 0.9907  join = 213.658 s  (21.3658 ms/pt)
+  simjoin_acorn              recall = 0.9930  join = 213.705 s  (21.3705 ms/pt)  speedup 1.00x  [order 0.015 s, fresh 1/10000, X-index 0.310 s not charged]
+PLOT,acorn_join_k100_sel5,acorn,2048,0.9907,21.36584
+PLOT,acorn_join_k100_sel5,simjoin_acorn,2048,0.9930,21.37045
+
+[1326.876 s] Done (filtered k-join)

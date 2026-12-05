@@ -1,0 +1,52 @@
+[0.101 s] X=query(10000) Y=base(1000000) k=10  sel=1.000% (nclass=100)  gamma=64 (CAPPED)  delta=40  efC=40
+[51.205 s] HNSW Y index ready
+[1472.671 s] ACORN-gamma index ready (1421.5 s)
+[1473.125 s] orders: MST same-label 32.7% (cost 0.29 s) | Kruskal same-label 1.0% (cost 0.16 s)
+MSTQ,join,100,40,0.3265,276.54,0.290
+[1473.299 s] GT ready
+
+=== join_k10_c100  sel=1.000%  gamma=64  delta=40 ===
+  hnsw_post              ef=1000   recall 0.8703  1.1614 ms/pt
+PLOT,join_k10_c100,hnsw_post,1000,0.8703,1.16145
+  kruskal_post           ef=1000   recall 0.8703  1.0053 ms/pt
+PLOT,join_k10_c100,kruskal_post,1000,0.8703,1.00532
+  mst_post               ef=1000   recall 0.8705  1.0527 ms/pt
+PLOT,join_k10_c100,mst_post,1000,0.8705,1.05265
+  hnsw_post              ef=2000   recall 0.9886  2.0401 ms/pt
+PLOT,join_k10_c100,hnsw_post,2000,0.9886,2.04007
+  kruskal_post           ef=2000   recall 0.9886  1.8227 ms/pt
+PLOT,join_k10_c100,kruskal_post,2000,0.9886,1.82272
+  mst_post               ef=2000   recall 0.9886  1.9410 ms/pt
+PLOT,join_k10_c100,mst_post,2000,0.9886,1.94104
+  hnsw_post              ef=4000   recall 0.9967  3.6669 ms/pt
+PLOT,join_k10_c100,hnsw_post,4000,0.9967,3.66694
+  kruskal_post           ef=4000   recall 0.9967  3.4125 ms/pt
+PLOT,join_k10_c100,kruskal_post,4000,0.9967,3.41248
+  mst_post               ef=4000   recall 0.9967  3.4902 ms/pt
+PLOT,join_k10_c100,mst_post,4000,0.9967,3.49018
+  acorn_gamma            ef=32     recall 0.6469  0.2821 ms/pt
+PLOT,join_k10_c100,acorn_gamma,32,0.6469,0.28206
+  kruskal_acorn_gamma    ef=32     recall 0.7188  0.2449 ms/pt
+PLOT,join_k10_c100,kruskal_acorn_gamma,32,0.7188,0.24487
+  mst_acorn_gamma        ef=32     recall 0.7086  0.2659 ms/pt
+PLOT,join_k10_c100,mst_acorn_gamma,32,0.7086,0.26591
+  acorn_gamma            ef=64     recall 0.7674  0.4801 ms/pt
+PLOT,join_k10_c100,acorn_gamma,64,0.7674,0.48009
+  kruskal_acorn_gamma    ef=64     recall 0.8355  0.4170 ms/pt
+PLOT,join_k10_c100,kruskal_acorn_gamma,64,0.8355,0.41698
+  mst_acorn_gamma        ef=64     recall 0.8298  0.4364 ms/pt
+PLOT,join_k10_c100,mst_acorn_gamma,64,0.8298,0.43642
+  acorn_gamma            ef=128    recall 0.8477  0.7576 ms/pt
+PLOT,join_k10_c100,acorn_gamma,128,0.8477,0.75759
+  kruskal_acorn_gamma    ef=128    recall 0.9150  0.7549 ms/pt
+PLOT,join_k10_c100,kruskal_acorn_gamma,128,0.9150,0.75489
+  mst_acorn_gamma        ef=128    recall 0.9087  0.8205 ms/pt
+PLOT,join_k10_c100,mst_acorn_gamma,128,0.9087,0.82048
+  acorn_gamma            ef=256    recall 0.8923  1.4293 ms/pt
+PLOT,join_k10_c100,acorn_gamma,256,0.8923,1.42933
+  kruskal_acorn_gamma    ef=256    recall 0.9579  1.4217 ms/pt
+PLOT,join_k10_c100,kruskal_acorn_gamma,256,0.9579,1.42169
+  mst_acorn_gamma        ef=256    recall 0.9530  1.4786 ms/pt
+PLOT,join_k10_c100,mst_acorn_gamma,256,0.9530,1.47862
+
+[1754.035 s] Done

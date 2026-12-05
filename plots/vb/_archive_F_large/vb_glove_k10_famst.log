@@ -1,0 +1,51 @@
+[0.661 s] /home/zjc/theta/dataset/vb_glove: Y=1193514 x 200, X=99 probes, k=10
+[0.663 s] per-query selectivity: min 0.0133%  mean 7.19%  max 24.1%
+[1.920 s] HNSW Y graph: cached (built in 762.4 s)
+ORDERCHK,vb_glove_k10,famst,F99_dna,0.1122
+[1.935 s] foundation-AMST: 1 orders (theta=0.050)
+[1.935 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_glove_k10,kruskal,0,0.0556
+ORDERCHK,vb_glove_k10,akr,0.000,0.0556
+ORDERCHK,vb_glove_k10,akr,0.005,0.0667
+ORDERCHK,vb_glove_k10,akr,0.010,0.0667
+ORDERCHK,vb_glove_k10,akr,0.020,0.0667
+ORDERCHK,vb_glove_k10,akr,0.030,0.0889
+ORDERCHK,vb_glove_k10,akr,0.050,0.1111
+ORDERCHK,vb_glove_k10,akr,0.100,0.1648
+ORDERCHK,vb_glove_k10,mst,1,0.0306
+ORDERCHK,vb_glove_k10,mst,2,0.0714
+ORDERCHK,vb_glove_k10,mst,5,0.2143
+ORDERCHK,vb_glove_k10,mst,10,0.3673
+ORDERCHK,vb_glove_k10,mst,20,0.5102
+ORDERCHK,vb_glove_k10,mst,50,0.5510
+ORDERCHK,vb_glove_k10,mst,100,0.5612
+ORDERCHK,vb_glove_k10,mst,200,0.5612
+[1.935 s] ef grids after clamp to k=10: post=8 pts, two-hop=8 pts
+
+=== vb_glove_k10  k=10  (all methods on one HNSW graph) ===
+PLOT,vb_glove_k10,famst_F99_dna,16,0.3747,0.08791
+DIST,vb_glove_k10,famst_F99_dna,16,0.3747,493.3
+  famst_F99_dna              ef=16     recall 0.3747    0.0879 ms/probe      493.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,32,0.4515,0.15751
+DIST,vb_glove_k10,famst_F99_dna,32,0.4515,703.8
+  famst_F99_dna              ef=32     recall 0.4515    0.1575 ms/probe      703.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,64,0.4970,0.31463
+DIST,vb_glove_k10,famst_F99_dna,64,0.4970,1063.8
+  famst_F99_dna              ef=64     recall 0.4970    0.3146 ms/probe     1063.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,128,0.5455,0.58439
+DIST,vb_glove_k10,famst_F99_dna,128,0.5455,1670.3
+  famst_F99_dna              ef=128    recall 0.5455    0.5844 ms/probe     1670.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,256,0.5798,1.24052
+DIST,vb_glove_k10,famst_F99_dna,256,0.5798,2723.2
+  famst_F99_dna              ef=256    recall 0.5798    1.2405 ms/probe     2723.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,512,0.6273,2.68537
+DIST,vb_glove_k10,famst_F99_dna,512,0.6273,4498.3
+  famst_F99_dna              ef=512    recall 0.6273    2.6854 ms/probe     4498.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,1024,0.6434,6.12556
+DIST,vb_glove_k10,famst_F99_dna,1024,0.6434,7180.3
+  famst_F99_dna              ef=1024   recall 0.6434    6.1256 ms/probe     7180.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k10,famst_F99_dna,2048,0.6545,14.75256
+DIST,vb_glove_k10,famst_F99_dna,2048,0.6545,11207.6
+  famst_F99_dna              ef=2048   recall 0.6545   14.7526 ms/probe    11207.6 dist/probe  (order 0.00 s)
+
+[9.711 s] Done

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="760" height="540" fill="white"/>
+<text x="78" y="24" font-size="16" font-weight="bold">Filtered search: recall@10 vs latency &#8212; synth_1pct</text>
+<line x1="78.0" y1="44" x2="78.0" y2="474" stroke="#eee"/>
+<text x="78.0" y="494" text-anchor="middle" fill="#444">0</text>
+<line x1="334.0" y1="44" x2="334.0" y2="474" stroke="#eee"/>
+<text x="334.0" y="494" text-anchor="middle" fill="#444">1</text>
+<line x1="590.0" y1="44" x2="590.0" y2="474" stroke="#eee"/>
+<text x="590.0" y="494" text-anchor="middle" fill="#444">2</text>
+<line x1="78" y1="474.0" x2="590" y2="474.0" stroke="#eee"/>
+<text x="68" y="478.0" text-anchor="end" fill="#444">0.30</text>
+<line x1="78" y1="402.3" x2="590" y2="402.3" stroke="#eee"/>
+<text x="68" y="406.3" text-anchor="end" fill="#444">0.40</text>
+<line x1="78" y1="330.7" x2="590" y2="330.7" stroke="#eee"/>
+<text x="68" y="334.7" text-anchor="end" fill="#444">0.50</text>
+<line x1="78" y1="259.0" x2="590" y2="259.0" stroke="#eee"/>
+<text x="68" y="263.0" text-anchor="end" fill="#444">0.60</text>
+<line x1="78" y1="187.3" x2="590" y2="187.3" stroke="#eee"/>
+<text x="68" y="191.3" text-anchor="end" fill="#444">0.70</text>
+<line x1="78" y1="115.7" x2="590" y2="115.7" stroke="#eee"/>
+<text x="68" y="119.7" text-anchor="end" fill="#444">0.80</text>
+<line x1="78" y1="44.0" x2="590" y2="44.0" stroke="#eee"/>
+<text x="68" y="48.0" text-anchor="end" fill="#444">0.90</text>
+<rect x="78" y="44" width="512" height="430" fill="none" stroke="#888"/>
+<text x="334" y="518" text-anchor="middle">latency (ms / query, single-thread)</text>
+<text x="22" y="259" text-anchor="middle" transform="rotate(-90 22 259)">recall@10</text>
+<path d="M110.7,473.4 L143.9,366.9 L176.5,299.3 L217.0,244.5 L259.6,207.8 L311.2,175.2 L341.7,147.6 L387.0,123.0 L470.6,102.3 L552.2,90.4" fill="none" stroke="#d62728" stroke-width="2"/>
+<circle cx="110.7" cy="473.4" r="3.5" fill="#d62728"/>
+<circle cx="143.9" cy="366.9" r="3.5" fill="#d62728"/>
+<circle cx="176.5" cy="299.3" r="3.5" fill="#d62728"/>
+<circle cx="217.0" cy="244.5" r="3.5" fill="#d62728"/>
+<circle cx="259.6" cy="207.8" r="3.5" fill="#d62728"/>
+<circle cx="311.2" cy="175.2" r="3.5" fill="#d62728"/>
+<circle cx="341.7" cy="147.6" r="3.5" fill="#d62728"/>
+<circle cx="387.0" cy="123.0" r="3.5" fill="#d62728"/>
+<circle cx="470.6" cy="102.3" r="3.5" fill="#d62728"/>
+<circle cx="552.2" cy="90.4" r="3.5" fill="#d62728"/>
+<text x="115.7" y="467.4" fill="#d62728" font-size="10">ef=40</text>
+<text x="557.2" y="84.4" fill="#d62728" font-size="10">ef=400</text>
+<path d="M119.2,325.1 L152.0,252.6 L189.8,214.4 L233.9,193.5 L270.4,177.2 L309.8,165.4 L326.5,158.2 L353.3,152.1 L432.5,146.5 L492.9,142.9" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="119.2" cy="325.1" r="3.5" fill="#1f77b4"/>
+<circle cx="152.0" cy="252.6" r="3.5" fill="#1f77b4"/>
+<circle cx="189.8" cy="214.4" r="3.5" fill="#1f77b4"/>
+<circle cx="233.9" cy="193.5" r="3.5" fill="#1f77b4"/>
+<circle cx="270.4" cy="177.2" r="3.5" fill="#1f77b4"/>
+<circle cx="309.8" cy="165.4" r="3.5" fill="#1f77b4"/>
+<circle cx="326.5" cy="158.2" r="3.5" fill="#1f77b4"/>
+<circle cx="353.3" cy="152.1" r="3.5" fill="#1f77b4"/>
+<circle cx="432.5" cy="146.5" r="3.5" fill="#1f77b4"/>
+<circle cx="492.9" cy="142.9" r="3.5" fill="#1f77b4"/>
+<text x="124.2" y="319.1" fill="#1f77b4" font-size="10">ef=40</text>
+<text x="497.9" y="136.9" fill="#1f77b4" font-size="10">ef=400</text>
+<line x1="612" y1="54" x2="636" y2="54" stroke="#d62728" stroke-width="2"/>
+<circle cx="624" cy="54" r="3.5" fill="#d62728"/>
+<text x="642" y="58">one-hop</text>
+<line x1="612" y1="76" x2="636" y2="76" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="624" cy="76" r="3.5" fill="#1f77b4"/>
+<text x="642" y="80">two-hop</text>
+<text x="612" y="104" font-size="10" fill="#666">points: ef=40..400</text>
+</svg>

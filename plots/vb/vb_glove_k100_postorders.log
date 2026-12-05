@@ -1,0 +1,361 @@
+[0.485 s] /home/zjc/theta/dataset/vb_glove: Y=1193514 x 200, X=99 probes, k=100
+[0.487 s] per-query selectivity: min 0.0133%  mean 7.19%  max 24.1%
+[1.205 s] HNSW Y graph: cached (built in 762.4 s)
+[1.217 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_glove_k100,kruskal,0,0.0556
+ORDERCHK,vb_glove_k100,akr,0.000,0.0556
+ORDERCHK,vb_glove_k100,akr,0.005,0.0667
+ORDERCHK,vb_glove_k100,akr,0.010,0.0667
+ORDERCHK,vb_glove_k100,akr,0.020,0.0667
+ORDERCHK,vb_glove_k100,akr,0.030,0.0889
+ORDERCHK,vb_glove_k100,akr,0.050,0.1111
+ORDERCHK,vb_glove_k100,akr,0.100,0.1648
+ORDERCHK,vb_glove_k100,mst,1,0.0306
+ORDERCHK,vb_glove_k100,mst,2,0.0714
+ORDERCHK,vb_glove_k100,mst,5,0.2143
+ORDERCHK,vb_glove_k100,mst,10,0.3673
+ORDERCHK,vb_glove_k100,mst,20,0.5102
+ORDERCHK,vb_glove_k100,mst,50,0.5510
+ORDERCHK,vb_glove_k100,mst,100,0.5612
+ORDERCHK,vb_glove_k100,mst,200,0.5612
+[1.217 s] ef grids after clamp to k=100: post=8 pts, two-hop=6 pts
+
+=== vb_glove_k100  k=100  (post-filter order variants only on one HNSW graph) ===
+PLOT,vb_glove_k100,akr_t0.005_post,100,0.0729,0.34863
+DIST,vb_glove_k100,akr_t0.005_post,100,0.0729,3643.9
+  akr_t0.005_post            ef=100    recall 0.0729    0.3486 ms/probe     3643.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,100,0.0729,0.33984
+DIST,vb_glove_k100,akr_t0.010_post,100,0.0729,3643.9
+  akr_t0.010_post            ef=100    recall 0.0729    0.3398 ms/probe     3643.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,100,0.0729,0.34262
+DIST,vb_glove_k100,akr_t0.020_post,100,0.0729,3643.9
+  akr_t0.020_post            ef=100    recall 0.0729    0.3426 ms/probe     3643.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,100,0.0730,0.39591
+DIST,vb_glove_k100,akr_t0.030_post,100,0.0730,3645.4
+  akr_t0.030_post            ef=100    recall 0.0730    0.3959 ms/probe     3645.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,100,0.0730,0.35275
+DIST,vb_glove_k100,akr_t0.050_post,100,0.0730,3645.4
+  akr_t0.050_post            ef=100    recall 0.0730    0.3527 ms/probe     3645.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,100,0.0729,0.33362
+DIST,vb_glove_k100,akr_t0.100_post,100,0.0729,3634.2
+  akr_t0.100_post            ef=100    recall 0.0729    0.3336 ms/probe     3634.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,100,0.0735,0.36154
+DIST,vb_glove_k100,mst_d1_post,100,0.0735,3639.1
+  mst_d1_post                ef=100    recall 0.0735    0.3615 ms/probe     3639.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,100,0.0735,0.34912
+DIST,vb_glove_k100,mst_d2_post,100,0.0735,3638.2
+  mst_d2_post                ef=100    recall 0.0735    0.3491 ms/probe     3638.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,100,0.0735,0.34625
+DIST,vb_glove_k100,mst_d5_post,100,0.0735,3638.0
+  mst_d5_post                ef=100    recall 0.0735    0.3463 ms/probe     3638.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,100,0.0732,0.35166
+DIST,vb_glove_k100,mst_d10_post,100,0.0732,3629.4
+  mst_d10_post               ef=100    recall 0.0732    0.3517 ms/probe     3629.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,100,0.0738,0.33757
+DIST,vb_glove_k100,mst_d20_post,100,0.0738,3622.7
+  mst_d20_post               ef=100    recall 0.0738    0.3376 ms/probe     3622.7 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,100,0.0738,0.39110
+DIST,vb_glove_k100,mst_d50_post,100,0.0738,3622.7
+  mst_d50_post               ef=100    recall 0.0738    0.3911 ms/probe     3622.7 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,100,0.0739,0.41080
+DIST,vb_glove_k100,mst_d100_post,100,0.0739,3622.3
+  mst_d100_post              ef=100    recall 0.0739    0.4108 ms/probe     3622.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,100,0.0739,0.35584
+DIST,vb_glove_k100,mst_d200_post,100,0.0739,3622.3
+  mst_d200_post              ef=100    recall 0.0739    0.3558 ms/probe     3622.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,200,0.1435,0.66411
+DIST,vb_glove_k100,akr_t0.005_post,200,0.1435,6538.5
+  akr_t0.005_post            ef=200    recall 0.1435    0.6641 ms/probe     6538.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,200,0.1435,0.65930
+DIST,vb_glove_k100,akr_t0.010_post,200,0.1435,6538.5
+  akr_t0.010_post            ef=200    recall 0.1435    0.6593 ms/probe     6538.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,200,0.1435,0.66300
+DIST,vb_glove_k100,akr_t0.020_post,200,0.1435,6538.5
+  akr_t0.020_post            ef=200    recall 0.1435    0.6630 ms/probe     6538.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,200,0.1435,0.68129
+DIST,vb_glove_k100,akr_t0.030_post,200,0.1435,6538.5
+  akr_t0.030_post            ef=200    recall 0.1435    0.6813 ms/probe     6538.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,200,0.1435,0.67233
+DIST,vb_glove_k100,akr_t0.050_post,200,0.1435,6538.5
+  akr_t0.050_post            ef=200    recall 0.1435    0.6723 ms/probe     6538.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,200,0.1435,0.66332
+DIST,vb_glove_k100,akr_t0.100_post,200,0.1435,6533.3
+  akr_t0.100_post            ef=200    recall 0.1435    0.6633 ms/probe     6533.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,200,0.1442,0.66364
+DIST,vb_glove_k100,mst_d1_post,200,0.1442,6527.2
+  mst_d1_post                ef=200    recall 0.1442    0.6636 ms/probe     6527.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,200,0.1443,0.68394
+DIST,vb_glove_k100,mst_d2_post,200,0.1443,6527.5
+  mst_d2_post                ef=200    recall 0.1443    0.6839 ms/probe     6527.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,200,0.1442,0.66539
+DIST,vb_glove_k100,mst_d5_post,200,0.1442,6527.7
+  mst_d5_post                ef=200    recall 0.1442    0.6654 ms/probe     6527.7 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,200,0.1443,0.67808
+DIST,vb_glove_k100,mst_d10_post,200,0.1443,6530.9
+  mst_d10_post               ef=200    recall 0.1443    0.6781 ms/probe     6530.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,200,0.1446,0.74585
+DIST,vb_glove_k100,mst_d20_post,200,0.1446,6529.9
+  mst_d20_post               ef=200    recall 0.1446    0.7458 ms/probe     6529.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,200,0.1446,0.67963
+DIST,vb_glove_k100,mst_d50_post,200,0.1446,6530.1
+  mst_d50_post               ef=200    recall 0.1446    0.6796 ms/probe     6530.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,200,0.1447,0.70648
+DIST,vb_glove_k100,mst_d100_post,200,0.1447,6530.3
+  mst_d100_post              ef=200    recall 0.1447    0.7065 ms/probe     6530.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,200,0.1447,0.66641
+DIST,vb_glove_k100,mst_d200_post,200,0.1447,6530.3
+  mst_d200_post              ef=200    recall 0.1447    0.6664 ms/probe     6530.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,400,0.2597,1.37217
+DIST,vb_glove_k100,akr_t0.005_post,400,0.2597,12270.0
+  akr_t0.005_post            ef=400    recall 0.2597    1.3722 ms/probe    12270.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,400,0.2597,1.36624
+DIST,vb_glove_k100,akr_t0.010_post,400,0.2597,12270.0
+  akr_t0.010_post            ef=400    recall 0.2597    1.3662 ms/probe    12270.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,400,0.2597,1.38522
+DIST,vb_glove_k100,akr_t0.020_post,400,0.2597,12270.0
+  akr_t0.020_post            ef=400    recall 0.2597    1.3852 ms/probe    12270.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,400,0.2597,1.33774
+DIST,vb_glove_k100,akr_t0.030_post,400,0.2597,12270.1
+  akr_t0.030_post            ef=400    recall 0.2597    1.3377 ms/probe    12270.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,400,0.2597,1.37764
+DIST,vb_glove_k100,akr_t0.050_post,400,0.2597,12270.1
+  akr_t0.050_post            ef=400    recall 0.2597    1.3776 ms/probe    12270.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,400,0.2590,1.37957
+DIST,vb_glove_k100,akr_t0.100_post,400,0.2590,12263.0
+  akr_t0.100_post            ef=400    recall 0.2590    1.3796 ms/probe    12263.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,400,0.2588,1.37267
+DIST,vb_glove_k100,mst_d1_post,400,0.2588,12254.6
+  mst_d1_post                ef=400    recall 0.2588    1.3727 ms/probe    12254.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,400,0.2588,1.39734
+DIST,vb_glove_k100,mst_d2_post,400,0.2588,12254.8
+  mst_d2_post                ef=400    recall 0.2588    1.3973 ms/probe    12254.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,400,0.2588,1.46489
+DIST,vb_glove_k100,mst_d5_post,400,0.2588,12256.8
+  mst_d5_post                ef=400    recall 0.2588    1.4649 ms/probe    12256.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,400,0.2588,1.40057
+DIST,vb_glove_k100,mst_d10_post,400,0.2588,12260.5
+  mst_d10_post               ef=400    recall 0.2588    1.4006 ms/probe    12260.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,400,0.2590,1.36619
+DIST,vb_glove_k100,mst_d20_post,400,0.2590,12262.9
+  mst_d20_post               ef=400    recall 0.2590    1.3662 ms/probe    12262.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,400,0.2590,1.36306
+DIST,vb_glove_k100,mst_d50_post,400,0.2590,12263.3
+  mst_d50_post               ef=400    recall 0.2590    1.3631 ms/probe    12263.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,400,0.2590,1.37156
+DIST,vb_glove_k100,mst_d100_post,400,0.2590,12263.3
+  mst_d100_post              ef=400    recall 0.2590    1.3716 ms/probe    12263.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,400,0.2590,1.37688
+DIST,vb_glove_k100,mst_d200_post,400,0.2590,12263.3
+  mst_d200_post              ef=400    recall 0.2590    1.3769 ms/probe    12263.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,800,0.3636,2.87300
+DIST,vb_glove_k100,akr_t0.005_post,800,0.3636,22708.2
+  akr_t0.005_post            ef=800    recall 0.3636    2.8730 ms/probe    22708.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,800,0.3636,2.81706
+DIST,vb_glove_k100,akr_t0.010_post,800,0.3636,22708.2
+  akr_t0.010_post            ef=800    recall 0.3636    2.8171 ms/probe    22708.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,800,0.3636,2.93703
+DIST,vb_glove_k100,akr_t0.020_post,800,0.3636,22708.2
+  akr_t0.020_post            ef=800    recall 0.3636    2.9370 ms/probe    22708.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,800,0.3637,2.87962
+DIST,vb_glove_k100,akr_t0.030_post,800,0.3637,22709.9
+  akr_t0.030_post            ef=800    recall 0.3637    2.8796 ms/probe    22709.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,800,0.3637,2.86459
+DIST,vb_glove_k100,akr_t0.050_post,800,0.3637,22709.8
+  akr_t0.050_post            ef=800    recall 0.3637    2.8646 ms/probe    22709.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,800,0.3637,3.04754
+DIST,vb_glove_k100,akr_t0.100_post,800,0.3637,22709.3
+  akr_t0.100_post            ef=800    recall 0.3637    3.0475 ms/probe    22709.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,800,0.3637,3.09238
+DIST,vb_glove_k100,mst_d1_post,800,0.3637,22696.8
+  mst_d1_post                ef=800    recall 0.3637    3.0924 ms/probe    22696.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,800,0.3637,3.11854
+DIST,vb_glove_k100,mst_d2_post,800,0.3637,22697.4
+  mst_d2_post                ef=800    recall 0.3637    3.1185 ms/probe    22697.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,800,0.3638,2.87663
+DIST,vb_glove_k100,mst_d5_post,800,0.3638,22704.1
+  mst_d5_post                ef=800    recall 0.3638    2.8766 ms/probe    22704.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,800,0.3638,3.01053
+DIST,vb_glove_k100,mst_d10_post,800,0.3638,22706.8
+  mst_d10_post               ef=800    recall 0.3638    3.0105 ms/probe    22706.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,800,0.3642,2.91993
+DIST,vb_glove_k100,mst_d20_post,800,0.3642,22719.0
+  mst_d20_post               ef=800    recall 0.3642    2.9199 ms/probe    22719.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,800,0.3643,2.85031
+DIST,vb_glove_k100,mst_d50_post,800,0.3643,22719.8
+  mst_d50_post               ef=800    recall 0.3643    2.8503 ms/probe    22719.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,800,0.3643,2.91689
+DIST,vb_glove_k100,mst_d100_post,800,0.3643,22719.9
+  mst_d100_post              ef=800    recall 0.3643    2.9169 ms/probe    22719.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,800,0.3643,2.96643
+DIST,vb_glove_k100,mst_d200_post,800,0.3643,22719.9
+  mst_d200_post              ef=800    recall 0.3643    2.9664 ms/probe    22719.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,1600,0.4873,5.68980
+DIST,vb_glove_k100,akr_t0.005_post,1600,0.4873,41094.6
+  akr_t0.005_post            ef=1600   recall 0.4873    5.6898 ms/probe    41094.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,1600,0.4873,5.63589
+DIST,vb_glove_k100,akr_t0.010_post,1600,0.4873,41094.6
+  akr_t0.010_post            ef=1600   recall 0.4873    5.6359 ms/probe    41094.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,1600,0.4873,5.73529
+DIST,vb_glove_k100,akr_t0.020_post,1600,0.4873,41094.6
+  akr_t0.020_post            ef=1600   recall 0.4873    5.7353 ms/probe    41094.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,1600,0.4874,5.83110
+DIST,vb_glove_k100,akr_t0.030_post,1600,0.4874,41094.5
+  akr_t0.030_post            ef=1600   recall 0.4874    5.8311 ms/probe    41094.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,1600,0.4875,5.85689
+DIST,vb_glove_k100,akr_t0.050_post,1600,0.4875,41094.4
+  akr_t0.050_post            ef=1600   recall 0.4875    5.8569 ms/probe    41094.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,1600,0.4875,5.70700
+DIST,vb_glove_k100,akr_t0.100_post,1600,0.4875,41093.1
+  akr_t0.100_post            ef=1600   recall 0.4875    5.7070 ms/probe    41093.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,1600,0.4873,5.67011
+DIST,vb_glove_k100,mst_d1_post,1600,0.4873,41130.0
+  mst_d1_post                ef=1600   recall 0.4873    5.6701 ms/probe    41130.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,1600,0.4873,5.78088
+DIST,vb_glove_k100,mst_d2_post,1600,0.4873,41130.6
+  mst_d2_post                ef=1600   recall 0.4873    5.7809 ms/probe    41130.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,1600,0.4873,5.85393
+DIST,vb_glove_k100,mst_d5_post,1600,0.4873,41131.8
+  mst_d5_post                ef=1600   recall 0.4873    5.8539 ms/probe    41131.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,1600,0.4873,5.73641
+DIST,vb_glove_k100,mst_d10_post,1600,0.4873,41132.6
+  mst_d10_post               ef=1600   recall 0.4873    5.7364 ms/probe    41132.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,1600,0.4873,5.81920
+DIST,vb_glove_k100,mst_d20_post,1600,0.4873,41132.0
+  mst_d20_post               ef=1600   recall 0.4873    5.8192 ms/probe    41132.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,1600,0.4873,5.65377
+DIST,vb_glove_k100,mst_d50_post,1600,0.4873,41132.8
+  mst_d50_post               ef=1600   recall 0.4873    5.6538 ms/probe    41132.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,1600,0.4873,5.73496
+DIST,vb_glove_k100,mst_d100_post,1600,0.4873,41132.8
+  mst_d100_post              ef=1600   recall 0.4873    5.7350 ms/probe    41132.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,1600,0.4873,5.74154
+DIST,vb_glove_k100,mst_d200_post,1600,0.4873,41132.8
+  mst_d200_post              ef=1600   recall 0.4873    5.7415 ms/probe    41132.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,3200,0.5762,10.22918
+DIST,vb_glove_k100,akr_t0.005_post,3200,0.5762,70415.6
+  akr_t0.005_post            ef=3200   recall 0.5762   10.2292 ms/probe    70415.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,3200,0.5762,10.33438
+DIST,vb_glove_k100,akr_t0.010_post,3200,0.5762,70415.6
+  akr_t0.010_post            ef=3200   recall 0.5762   10.3344 ms/probe    70415.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,3200,0.5762,10.46277
+DIST,vb_glove_k100,akr_t0.020_post,3200,0.5762,70415.6
+  akr_t0.020_post            ef=3200   recall 0.5762   10.4628 ms/probe    70415.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,3200,0.5762,10.21537
+DIST,vb_glove_k100,akr_t0.030_post,3200,0.5762,70415.2
+  akr_t0.030_post            ef=3200   recall 0.5762   10.2154 ms/probe    70415.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,3200,0.5762,10.28839
+DIST,vb_glove_k100,akr_t0.050_post,3200,0.5762,70415.3
+  akr_t0.050_post            ef=3200   recall 0.5762   10.2884 ms/probe    70415.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,3200,0.5762,10.25159
+DIST,vb_glove_k100,akr_t0.100_post,3200,0.5762,70414.9
+  akr_t0.100_post            ef=3200   recall 0.5762   10.2516 ms/probe    70414.9 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,3200,0.5761,10.12724
+DIST,vb_glove_k100,mst_d1_post,3200,0.5761,70413.3
+  mst_d1_post                ef=3200   recall 0.5761   10.1272 ms/probe    70413.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,3200,0.5761,10.39133
+DIST,vb_glove_k100,mst_d2_post,3200,0.5761,70412.8
+  mst_d2_post                ef=3200   recall 0.5761   10.3913 ms/probe    70412.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,3200,0.5761,10.30350
+DIST,vb_glove_k100,mst_d5_post,3200,0.5761,70413.2
+  mst_d5_post                ef=3200   recall 0.5761   10.3035 ms/probe    70413.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,3200,0.5761,10.35214
+DIST,vb_glove_k100,mst_d10_post,3200,0.5761,70413.7
+  mst_d10_post               ef=3200   recall 0.5761   10.3521 ms/probe    70413.7 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,3200,0.5761,10.13222
+DIST,vb_glove_k100,mst_d20_post,3200,0.5761,70411.5
+  mst_d20_post               ef=3200   recall 0.5761   10.1322 ms/probe    70411.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,3200,0.5761,10.31064
+DIST,vb_glove_k100,mst_d50_post,3200,0.5761,70412.4
+  mst_d50_post               ef=3200   recall 0.5761   10.3106 ms/probe    70412.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,3200,0.5761,10.18520
+DIST,vb_glove_k100,mst_d100_post,3200,0.5761,70412.5
+  mst_d100_post              ef=3200   recall 0.5761   10.1852 ms/probe    70412.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,3200,0.5761,10.30262
+DIST,vb_glove_k100,mst_d200_post,3200,0.5761,70412.5
+  mst_d200_post              ef=3200   recall 0.5761   10.3026 ms/probe    70412.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,6400,0.6560,17.47772
+DIST,vb_glove_k100,akr_t0.005_post,6400,0.6560,113635.3
+  akr_t0.005_post            ef=6400   recall 0.6560   17.4777 ms/probe   113635.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,6400,0.6560,17.61329
+DIST,vb_glove_k100,akr_t0.010_post,6400,0.6560,113635.3
+  akr_t0.010_post            ef=6400   recall 0.6560   17.6133 ms/probe   113635.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,6400,0.6560,17.40328
+DIST,vb_glove_k100,akr_t0.020_post,6400,0.6560,113635.3
+  akr_t0.020_post            ef=6400   recall 0.6560   17.4033 ms/probe   113635.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,6400,0.6560,17.55252
+DIST,vb_glove_k100,akr_t0.030_post,6400,0.6560,113645.6
+  akr_t0.030_post            ef=6400   recall 0.6560   17.5525 ms/probe   113645.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,6400,0.6561,17.51617
+DIST,vb_glove_k100,akr_t0.050_post,6400,0.6561,113646.4
+  akr_t0.050_post            ef=6400   recall 0.6561   17.5162 ms/probe   113646.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,6400,0.6561,17.02930
+DIST,vb_glove_k100,akr_t0.100_post,6400,0.6561,113646.0
+  akr_t0.100_post            ef=6400   recall 0.6561   17.0293 ms/probe   113646.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,6400,0.6560,17.21076
+DIST,vb_glove_k100,mst_d1_post,6400,0.6560,113648.0
+  mst_d1_post                ef=6400   recall 0.6560   17.2108 ms/probe   113648.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,6400,0.6560,16.90230
+DIST,vb_glove_k100,mst_d2_post,6400,0.6560,113650.5
+  mst_d2_post                ef=6400   recall 0.6560   16.9023 ms/probe   113650.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,6400,0.6561,17.05986
+DIST,vb_glove_k100,mst_d5_post,6400,0.6561,113651.0
+  mst_d5_post                ef=6400   recall 0.6561   17.0599 ms/probe   113651.0 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,6400,0.6562,17.10334
+DIST,vb_glove_k100,mst_d10_post,6400,0.6562,113651.7
+  mst_d10_post               ef=6400   recall 0.6562   17.1033 ms/probe   113651.7 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,6400,0.6562,17.02997
+DIST,vb_glove_k100,mst_d20_post,6400,0.6562,113650.3
+  mst_d20_post               ef=6400   recall 0.6562   17.0300 ms/probe   113650.3 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,6400,0.6562,19.65376
+DIST,vb_glove_k100,mst_d50_post,6400,0.6562,113648.2
+  mst_d50_post               ef=6400   recall 0.6562   19.6538 ms/probe   113648.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,6400,0.6562,20.35411
+DIST,vb_glove_k100,mst_d100_post,6400,0.6562,113648.5
+  mst_d100_post              ef=6400   recall 0.6562   20.3541 ms/probe   113648.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,6400,0.6562,19.68098
+DIST,vb_glove_k100,mst_d200_post,6400,0.6562,113648.5
+  mst_d200_post              ef=6400   recall 0.6562   19.6810 ms/probe   113648.5 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.005_post,12800,0.7396,32.15701
+DIST,vb_glove_k100,akr_t0.005_post,12800,0.7396,174305.6
+  akr_t0.005_post            ef=12800  recall 0.7396   32.1570 ms/probe   174305.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.010_post,12800,0.7396,31.56889
+DIST,vb_glove_k100,akr_t0.010_post,12800,0.7396,174305.6
+  akr_t0.010_post            ef=12800  recall 0.7396   31.5689 ms/probe   174305.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.020_post,12800,0.7396,28.23425
+DIST,vb_glove_k100,akr_t0.020_post,12800,0.7396,174305.6
+  akr_t0.020_post            ef=12800  recall 0.7396   28.2343 ms/probe   174305.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.030_post,12800,0.7396,27.94469
+DIST,vb_glove_k100,akr_t0.030_post,12800,0.7396,174305.4
+  akr_t0.030_post            ef=12800  recall 0.7396   27.9447 ms/probe   174305.4 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.050_post,12800,0.7396,32.26718
+DIST,vb_glove_k100,akr_t0.050_post,12800,0.7396,174305.6
+  akr_t0.050_post            ef=12800  recall 0.7396   32.2672 ms/probe   174305.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,akr_t0.100_post,12800,0.7396,32.32976
+DIST,vb_glove_k100,akr_t0.100_post,12800,0.7396,174305.6
+  akr_t0.100_post            ef=12800  recall 0.7396   32.3298 ms/probe   174305.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d1_post,12800,0.7396,32.14870
+DIST,vb_glove_k100,mst_d1_post,12800,0.7396,174302.8
+  mst_d1_post                ef=12800  recall 0.7396   32.1487 ms/probe   174302.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d2_post,12800,0.7396,31.93596
+DIST,vb_glove_k100,mst_d2_post,12800,0.7396,174302.2
+  mst_d2_post                ef=12800  recall 0.7396   31.9360 ms/probe   174302.2 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d5_post,12800,0.7396,31.92983
+DIST,vb_glove_k100,mst_d5_post,12800,0.7396,174301.8
+  mst_d5_post                ef=12800  recall 0.7396   31.9298 ms/probe   174301.8 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d10_post,12800,0.7398,31.94780
+DIST,vb_glove_k100,mst_d10_post,12800,0.7398,174303.7
+  mst_d10_post               ef=12800  recall 0.7398   31.9478 ms/probe   174303.7 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d20_post,12800,0.7398,31.69088
+DIST,vb_glove_k100,mst_d20_post,12800,0.7398,174302.6
+  mst_d20_post               ef=12800  recall 0.7398   31.6909 ms/probe   174302.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d50_post,12800,0.7398,32.18730
+DIST,vb_glove_k100,mst_d50_post,12800,0.7398,174309.1
+  mst_d50_post               ef=12800  recall 0.7398   32.1873 ms/probe   174309.1 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d100_post,12800,0.7398,29.87214
+DIST,vb_glove_k100,mst_d100_post,12800,0.7398,174309.6
+  mst_d100_post              ef=12800  recall 0.7398   29.8721 ms/probe   174309.6 dist/probe  (order 0.00 s)
+PLOT,vb_glove_k100,mst_d200_post,12800,0.7398,32.43615
+DIST,vb_glove_k100,mst_d200_post,12800,0.7398,174309.6
+  mst_d200_post              ef=12800  recall 0.7398   32.4361 ms/probe   174309.6 dist/probe  (order 0.00 s)
+
+[300.124 s] Done

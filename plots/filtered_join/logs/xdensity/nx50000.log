@@ -1,0 +1,19 @@
+[0.113 s] X = base (self) (50000 x 128, strided subsample), Y = base (1000000)  [SELF-JOIN]
+[51.785 s] Built HNSW over Y (1000000 pts) and X order graph (50000 pts, own index, build 1.184 s)
+[51.832 s] window order: 50000 of 50000 points ordered, y0-children=1
+[51.838 s] filtered join: /home/zjc/theta/dataset/sift/attr_5/sift_base_attr_5.ivecs, attr==1, selectivity = 20.02% (200226/1000000 of Y)
+[51.838 s] loaded cached filtered top-10 GT (/home/zjc/theta/dataset/sift/gt_cache/filt_self_nx50000_ny1000000_C5c1_k10_nq1000.ivecs)
+
+=== post_self_k10_sel20  k=10 ef=512  (|X|=50000, |Y|=1000000, sel=20.02%) ===
+  hnsw_post                  recall = 0.9909  join = 31.279 s  (0.6256 ms/pt)
+  simjoin_post               recall = 0.9910  join = 27.731 s  (0.5546 ms/pt)  speedup 1.13x  [order 0.047 s, fresh 1/50000, X-index 1.184 s not charged]
+PLOT,post_self_k10_sel20,hnsw_post,512,0.9909,0.62558
+PLOT,post_self_k10_sel20,simjoin_post,512,0.9910,0.55463
+
+=== acorn_self_k10_sel20  k=10 ef=128  (|X|=50000, |Y|=1000000, sel=20.02%) ===
+  acorn                      recall = 0.9711  join = 42.621 s  (0.8524 ms/pt)
+  simjoin_acorn              recall = 0.9721  join = 38.566 s  (0.7713 ms/pt)  speedup 1.11x  [order 0.047 s, fresh 1/50000, X-index 1.184 s not charged]
+PLOT,acorn_self_k10_sel20,acorn,128,0.9711,0.85241
+PLOT,acorn_self_k10_sel20,simjoin_acorn,128,0.9721,0.77132
+
+[191.945 s] Done (filtered k-join)

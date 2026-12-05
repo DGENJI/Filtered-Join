@@ -1,0 +1,111 @@
+[0.854 s] exv_glove  Y=1193514  X=99  k=100
+PLOT,exv_glove,kruskal,100,0.5030,0.44324
+DIST,exv_glove,kruskal,100,0.5030,1544.1
+  kruskal                  ef=100    recall 0.5030    0.4432 ms     1544.1 dist
+PLOT,exv_glove,kruskal,128,0.5332,0.58489
+DIST,exv_glove,kruskal,128,0.5332,1812.0
+  kruskal                  ef=128    recall 0.5332    0.5849 ms     1812.0 dist
+PLOT,exv_glove,kruskal,256,0.5905,1.24498
+DIST,exv_glove,kruskal,256,0.5905,2865.0
+  kruskal                  ef=256    recall 0.5905    1.2450 ms     2865.0 dist
+PLOT,exv_glove,kruskal,512,0.6308,2.82282
+DIST,exv_glove,kruskal,512,0.6308,4620.7
+  kruskal                  ef=512    recall 0.6308    2.8228 ms     4620.7 dist
+PLOT,exv_glove,kruskal,1024,0.6518,6.55975
+DIST,exv_glove,kruskal,1024,0.6518,7361.4
+  kruskal                  ef=1024   recall 0.6518    6.5597 ms     7361.4 dist
+PLOT,exv_glove,kruskal,2048,0.6616,14.60003
+DIST,exv_glove,kruskal,2048,0.6616,11385.1
+  kruskal                  ef=2048   recall 0.6616   14.6000 ms    11385.1 dist
+PLOT,exv_glove,ancestors,100,0.5125,0.43561
+DIST,exv_glove,ancestors,100,0.5125,1642.5
+  ancestors                ef=100    recall 0.5125    0.4356 ms     1642.5 dist
+PLOT,exv_glove,ancestors,128,0.5503,0.58147
+DIST,exv_glove,ancestors,128,0.5503,1933.5
+  ancestors                ef=128    recall 0.5503    0.5815 ms     1933.5 dist
+PLOT,exv_glove,ancestors,256,0.6216,1.20820
+DIST,exv_glove,ancestors,256,0.6216,3033.4
+  ancestors                ef=256    recall 0.6216    1.2082 ms     3033.4 dist
+PLOT,exv_glove,ancestors,512,0.6673,2.63846
+DIST,exv_glove,ancestors,512,0.6673,4823.4
+  ancestors                ef=512    recall 0.6673    2.6385 ms     4823.4 dist
+PLOT,exv_glove,ancestors,1024,0.6880,6.11621
+DIST,exv_glove,ancestors,1024,0.6880,7609.9
+  ancestors                ef=1024   recall 0.6880    6.1162 ms     7609.9 dist
+PLOT,exv_glove,ancestors,2048,0.6978,15.65877
+DIST,exv_glove,ancestors,2048,0.6978,11622.7
+  ancestors                ef=2048   recall 0.6978   15.6588 ms    11622.7 dist
+PLOT,exv_glove,preexpand,100,0.5087,0.48549
+DIST,exv_glove,preexpand,100,0.5087,1742.8
+  preexpand                ef=100    recall 0.5087    0.4855 ms     1742.8 dist
+PLOT,exv_glove,preexpand,128,0.5389,0.60760
+DIST,exv_glove,preexpand,128,0.5389,2020.9
+  preexpand                ef=128    recall 0.5389    0.6076 ms     2020.9 dist
+PLOT,exv_glove,preexpand,256,0.6061,1.23640
+DIST,exv_glove,preexpand,256,0.6061,3126.7
+  preexpand                ef=256    recall 0.6061    1.2364 ms     3126.7 dist
+PLOT,exv_glove,preexpand,512,0.6490,2.72872
+DIST,exv_glove,preexpand,512,0.6490,4812.4
+  preexpand                ef=512    recall 0.6490    2.7287 ms     4812.4 dist
+PLOT,exv_glove,preexpand,1024,0.6721,6.25818
+DIST,exv_glove,preexpand,1024,0.6721,7517.1
+  preexpand                ef=1024   recall 0.6721    6.2582 ms     7517.1 dist
+PLOT,exv_glove,preexpand,2048,0.6834,15.50169
+DIST,exv_glove,preexpand,2048,0.6834,11558.8
+  preexpand                ef=2048   recall 0.6834   15.5017 ms    11558.8 dist
+PLOT,exv_glove,combo,100,0.5199,0.50063
+DIST,exv_glove,combo,100,0.5199,1859.8
+  combo                    ef=100    recall 0.5199    0.5006 ms     1859.8 dist
+PLOT,exv_glove,combo,128,0.5519,0.62472
+DIST,exv_glove,combo,128,0.5519,2138.3
+  combo                    ef=128    recall 0.5519    0.6247 ms     2138.3 dist
+PLOT,exv_glove,combo,256,0.6243,1.27195
+DIST,exv_glove,combo,256,0.6243,3268.4
+  combo                    ef=256    recall 0.6243    1.2720 ms     3268.4 dist
+PLOT,exv_glove,combo,512,0.6759,2.65543
+DIST,exv_glove,combo,512,0.6759,4979.1
+  combo                    ef=512    recall 0.6759    2.6554 ms     4979.1 dist
+PLOT,exv_glove,combo,1024,0.7010,6.34837
+DIST,exv_glove,combo,1024,0.7010,7749.5
+  combo                    ef=1024   recall 0.7010    6.3484 ms     7749.5 dist
+PLOT,exv_glove,combo,2048,0.7112,15.80481
+DIST,exv_glove,combo,2048,0.7112,11782.6
+  combo                    ef=2048   recall 0.7112   15.8048 ms    11782.6 dist
+PLOT,exv_glove,noreuse,100,0.4130,0.37109
+DIST,exv_glove,noreuse,100,0.4130,1335.3
+  noreuse                  ef=100    recall 0.4130    0.3711 ms     1335.3 dist
+PLOT,exv_glove,noreuse,128,0.4377,0.46493
+DIST,exv_glove,noreuse,128,0.4377,1586.6
+  noreuse                  ef=128    recall 0.4377    0.4649 ms     1586.6 dist
+PLOT,exv_glove,noreuse,256,0.4822,1.03377
+DIST,exv_glove,noreuse,256,0.4822,2569.6
+  noreuse                  ef=256    recall 0.4822    1.0338 ms     2569.6 dist
+PLOT,exv_glove,noreuse,512,0.5171,2.28978
+DIST,exv_glove,noreuse,512,0.5171,4266.0
+  noreuse                  ef=512    recall 0.5171    2.2898 ms     4266.0 dist
+PLOT,exv_glove,noreuse,1024,0.5351,5.34648
+DIST,exv_glove,noreuse,1024,0.5351,6802.0
+  noreuse                  ef=1024   recall 0.5351    5.3465 ms     6802.0 dist
+PLOT,exv_glove,noreuse,2048,0.5457,14.20565
+DIST,exv_glove,noreuse,2048,0.5457,10661.6
+  noreuse                  ef=2048   recall 0.5457   14.2057 ms    10661.6 dist
+PLOT,exv_glove,vbase,100,0.8886,46.94411
+DIST,exv_glove,vbase,100,0.8886,217479.0
+  vbase                    ef=100    recall 0.8886   46.9441 ms   217479.0 dist  (term_cond=50)
+PLOT,exv_glove,vbase,128,0.8917,50.22494
+DIST,exv_glove,vbase,128,0.8917,229590.4
+  vbase                    ef=128    recall 0.8917   50.2249 ms   229590.4 dist  (term_cond=50)
+PLOT,exv_glove,vbase,256,0.8998,64.56165
+DIST,exv_glove,vbase,256,0.8998,274170.6
+  vbase                    ef=256    recall 0.8998   64.5617 ms   274170.6 dist  (term_cond=50)
+PLOT,exv_glove,vbase,512,0.9040,79.86586
+DIST,exv_glove,vbase,512,0.9040,324836.2
+  vbase                    ef=512    recall 0.9040   79.8659 ms   324836.2 dist  (term_cond=50)
+PLOT,exv_glove,vbase,1024,0.9081,96.54863
+DIST,exv_glove,vbase,1024,0.9081,384103.5
+  vbase                    ef=1024   recall 0.9081   96.5486 ms   384103.5 dist  (term_cond=50)
+PLOT,exv_glove,vbase,2048,0.9099,116.59079
+DIST,exv_glove,vbase,2048,0.9099,444254.1
+  vbase                    ef=2048   recall 0.9099  116.5908 ms   444254.1 dist  (term_cond=50)
+
+[177.025 s] Done

@@ -1,0 +1,63 @@
+[0.230 s] /home/zjc/theta/dataset/vb_glove: Y=1193514 x 200, X=99 probes, k=100
+[0.233 s] per-query selectivity: min 0.0133%  mean 7.19%  max 24.1%
+[0.702 s] HNSW Y graph: cached (built in 762.4 s)
+ORDERCHK,vb_glove_k100,famst,F99_dna,0.1122
+[0.715 s] foundation-AMST: 1 orders (theta=0.050)
+[0.715 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_glove_k100,kruskal,0,0.0556
+ORDERCHK,vb_glove_k100,akr,0.000,0.0556
+ORDERCHK,vb_glove_k100,akr,0.005,0.0667
+ORDERCHK,vb_glove_k100,akr,0.010,0.0667
+ORDERCHK,vb_glove_k100,akr,0.020,0.0667
+ORDERCHK,vb_glove_k100,akr,0.030,0.0889
+ORDERCHK,vb_glove_k100,akr,0.050,0.1111
+ORDERCHK,vb_glove_k100,akr,0.100,0.1648
+ORDERCHK,vb_glove_k100,mst,1,0.0306
+ORDERCHK,vb_glove_k100,mst,2,0.0714
+ORDERCHK,vb_glove_k100,mst,5,0.2143
+ORDERCHK,vb_glove_k100,mst,10,0.3673
+ORDERCHK,vb_glove_k100,mst,20,0.5102
+ORDERCHK,vb_glove_k100,mst,50,0.5510
+ORDERCHK,vb_glove_k100,mst,100,0.5612
+ORDERCHK,vb_glove_k100,mst,200,0.5612
+[0.715 s] ef grids after clamp to k=100: post=8 pts, two-hop=6 pts
+
+=== vb_glove_k100  k=100  (VBASE only on one HNSW graph) ===
+PLOT,vb_glove_k100,vbase,100,0.8886,46.53890
+DIST,vb_glove_k100,vbase,100,0.8886,217479.0
+  vbase                      ef=100    recall 0.8886   46.5389 ms/probe   217479.0 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,kruskal_vbase,100,0.8902,45.49698
+DIST,vb_glove_k100,kruskal_vbase,100,0.8902,217525.2
+  kruskal_vbase              ef=100    recall 0.8902   45.4970 ms/probe   217525.2 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,vbase,128,0.8917,49.75111
+DIST,vb_glove_k100,vbase,128,0.8917,229590.4
+  vbase                      ef=128    recall 0.8917   49.7511 ms/probe   229590.4 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,kruskal_vbase,128,0.8935,48.41047
+DIST,vb_glove_k100,kruskal_vbase,128,0.8935,229670.2
+  kruskal_vbase              ef=128    recall 0.8935   48.4105 ms/probe   229670.2 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,vbase,256,0.8998,64.30863
+DIST,vb_glove_k100,vbase,256,0.8998,274170.6
+  vbase                      ef=256    recall 0.8998   64.3086 ms/probe   274170.6 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,kruskal_vbase,256,0.8998,63.37646
+DIST,vb_glove_k100,kruskal_vbase,256,0.8998,274185.2
+  kruskal_vbase              ef=256    recall 0.8998   63.3765 ms/probe   274185.2 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,vbase,512,0.9040,77.01467
+DIST,vb_glove_k100,vbase,512,0.9040,324836.2
+  vbase                      ef=512    recall 0.9040   77.0147 ms/probe   324836.2 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,kruskal_vbase,512,0.9040,76.61654
+DIST,vb_glove_k100,kruskal_vbase,512,0.9040,324848.8
+  kruskal_vbase              ef=512    recall 0.9040   76.6165 ms/probe   324848.8 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,vbase,1024,0.9081,94.17075
+DIST,vb_glove_k100,vbase,1024,0.9081,384103.5
+  vbase                      ef=1024   recall 0.9081   94.1708 ms/probe   384103.5 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,kruskal_vbase,1024,0.9081,95.49461
+DIST,vb_glove_k100,kruskal_vbase,1024,0.9081,384110.4
+  kruskal_vbase              ef=1024   recall 0.9081   95.4946 ms/probe   384110.4 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,vbase,2048,0.9099,115.09791
+DIST,vb_glove_k100,vbase,2048,0.9099,444254.1
+  vbase                      ef=2048   recall 0.9099  115.0979 ms/probe   444254.1 dist/probe  (term_cond=50, order 0.00 s)
+PLOT,vb_glove_k100,kruskal_vbase,2048,0.9099,114.15569
+DIST,vb_glove_k100,kruskal_vbase,2048,0.9099,444258.8
+  kruskal_vbase              ef=2048   recall 0.9099  114.1557 ms/probe   444258.8 dist/probe  (term_cond=50, order 0.00 s)
+
+[267.774 s] Done

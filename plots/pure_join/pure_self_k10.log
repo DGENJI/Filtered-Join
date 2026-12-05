@@ -1,0 +1,35 @@
+[0.1 s] X = Y = SIFT base, nx=1000000 ny=1000000 d=128 k=10
+[0.5 s] HNSW graph loaded (cached)
+[0.5 s] Kruskal order: cached
+[4.3 s] exact GT: BUILT in 3.8 s
+
+=== unfiltered self-join, SIFT 1M, k=10  (recall on 1000 sampled probes, latency over all 1000000) ===
+PLOT,pure_self_k10,noreuse,16,0.9737,0.03980
+DIST,pure_self_k10,noreuse,16,0.9737,649.6
+  noreuse    ef=16    recall 0.9737    0.0398 ms/probe      649.6 dist/probe  (40 s total)
+PLOT,pure_self_k10,simjoin,16,0.9728,0.02834
+DIST,pure_self_k10,simjoin,16,0.9728,600.5
+  simjoin    ef=16    recall 0.9728    0.0283 ms/probe      600.5 dist/probe  (28 s total)
+PLOT,pure_self_k10,vbase,16,0.9978,0.15086
+DIST,pure_self_k10,vbase,16,0.9978,1958.0
+  vbase      ef=16    recall 0.9978    0.1509 ms/probe     1958.0 dist/probe  (151 s total)
+PLOT,pure_self_k10,noreuse,64,0.9970,0.11878
+DIST,pure_self_k10,noreuse,64,0.9970,1713.5
+  noreuse    ef=64    recall 0.9970    0.1188 ms/probe     1713.5 dist/probe  (119 s total)
+PLOT,pure_self_k10,simjoin,64,0.9968,0.09261
+DIST,pure_self_k10,simjoin,64,0.9968,1691.9
+  simjoin    ef=64    recall 0.9968    0.0926 ms/probe     1691.9 dist/probe  (93 s total)
+PLOT,pure_self_k10,vbase,64,0.9987,0.25899
+DIST,pure_self_k10,vbase,64,0.9987,3213.7
+  vbase      ef=64    recall 0.9987    0.2590 ms/probe     3213.7 dist/probe  (259 s total)
+PLOT,pure_self_k10,noreuse,256,0.9992,0.38881
+DIST,pure_self_k10,noreuse,256,0.9992,5074.6
+  noreuse    ef=256   recall 0.9992    0.3888 ms/probe     5074.6 dist/probe  (389 s total)
+PLOT,pure_self_k10,simjoin,256,0.9992,0.31771
+DIST,pure_self_k10,simjoin,256,0.9992,5068.1
+  simjoin    ef=256   recall 0.9992    0.3177 ms/probe     5068.1 dist/probe  (318 s total)
+PLOT,pure_self_k10,vbase,256,0.9993,0.55172
+DIST,pure_self_k10,vbase,256,0.9993,6423.3
+  vbase      ef=256   recall 0.9993    0.5517 ms/probe     6423.3 dist/probe  (552 s total)
+
+[1952.3 s] Done

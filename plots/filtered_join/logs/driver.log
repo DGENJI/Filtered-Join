@@ -1,0 +1,28 @@
+== GT prepass (cached; skipped when the files already exist) ==
+  GT cached:  join k=10 sel=20%
+  GT cach  GT ready: join k=10 sel=10%
+  GT ready: join k=10 sel=5%
+  GT ready: join k=100 sel=20%
+  GT ready: join k=100 sel=10%
+  GT ready: join k=100 sel=5%
+  GT ready: self k=10 sel=20%
+  GT ready: self k=10 sel=10%
+  GT ready: self k=10 sel=5%
+  GT ready: self k=100 sel=20%
+  GT ready: self k=100 sel=10%
+  GT ready: self k=100 sel=5%
+./demos/run_simjoin_filtered.sh: line 79: syntax error near unexpected token `('
+./demos/run_simjoin_filtered.sh: line 79: `  echo "launched $case k=$k sel=${sel}% -> $log (pid $!)"'
+_k10_sel10.log (pid 135797)
+launched join k=10 sel=5% -> plots/simjoin_filtered_logs/join_k10_sel5.log (pid 135799)
+launched join k=100 sel=20% -> plots/simjoin_filtered_logs/join_k100_sel20.log (pid 135802)
+launched join k=100 sel=10% -> plots/simjoin_filtered_logs/join_k100_sel10.log (pid 135805)
+launched join k=100 sel=5% -> plots/simjoin_filtered_logs/join_k100_sel5.log (pid 135807)
+launched self k=10 sel=20% -> plots/simjoin_filtered_logs/self_k10_sel20.log (pid 135810)
+launched self k=10 sel=10% -> plots/simjoin_filtered_logs/self_k10_sel10.log (pid 135812)
+launched self k=10 sel=5% -> plots/simjoin_filtered_logs/self_k10_sel5.log (pid 135814)
+launched self k=100 sel=20% -> plots/simjoin_filtered_logs/self_k100_sel20.log (pid 135818)
+launched self k=100 sel=10% -> plots/simjoin_filtered_logs/self_k100_sel10.log (pid 135819)
+launched self k=100 sel=5% -> plots/simjoin_filtered_logs/self_k100_sel5.log (pid 135821)
+ALL DONE
+merged 240 PLOT rows -> plots/simjoin_filtered_logs/all_plots.csv

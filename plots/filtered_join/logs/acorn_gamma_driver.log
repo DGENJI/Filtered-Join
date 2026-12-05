@@ -1,0 +1,19 @@
+== ACORN-gamma index prepass ==
+  cached:  gamma=5
+  cached:  gamma=10
+  cached:  gamma=20
+== timed sweep ==
+launched join k=10 sel=20% gamma=5 -> plots/filtered_join/logs/acorn_gamma_join_k10_sel20.log (pid 40721)
+launched join k=10 sel=10% gamma=10 -> plots/filtered_join/logs/acorn_gamma_join_k10_sel10.log (pid 40722)
+launched join k=10 sel=5% gamma=20 -> plots/filtered_join/logs/acorn_gamma_join_k10_sel5.log (pid 40723)
+launched join k=100 sel=20% gamma=5 -> plots/filtered_join/logs/acorn_gamma_join_k100_sel20.log (pid 40724)
+launched join k=100 sel=10% gamma=10 -> plots/filtered_join/logs/acorn_gamma_join_k100_sel10.log (pid 40725)
+launched join k=100 sel=5% gamma=20 -> plots/filtered_join/logs/acorn_gamma_join_k100_sel5.log (pid 40726)
+launched self k=10 sel=20% gamma=5 -> plots/filtered_join/logs/acorn_gamma_self_k10_sel20.log (pid 40727)
+launched self k=10 sel=10% gamma=10 -> plots/filtered_join/logs/acorn_gamma_self_k10_sel10.log (pid 40728)
+launched self k=10 sel=5% gamma=20 -> plots/filtered_join/logs/acorn_gamma_self_k10_sel5.log (pid 40729)
+launched self k=100 sel=20% gamma=5 -> plots/filtered_join/logs/acorn_gamma_self_k100_sel20.log (pid 40730)
+launched self k=100 sel=10% gamma=10 -> plots/filtered_join/logs/acorn_gamma_self_k100_sel10.log (pid 40731)
+launched self k=100 sel=5% gamma=20 -> plots/filtered_join/logs/acorn_gamma_self_k100_sel5.log (pid 40732)
+ALL DONE
+merged 60 rows -> plots/filtered_join/logs/acorn_gamma_plots.csv

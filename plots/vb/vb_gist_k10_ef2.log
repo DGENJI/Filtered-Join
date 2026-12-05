@@ -1,0 +1,178 @@
+[11.265 s] /home/zjc/theta/dataset/vb_gist: Y=1000000 x 960, X=100 probes, k=10
+[11.267 s] per-query selectivity: min 0.0167%  mean 8.67%  max 24.1%
+[21.022 s] HNSW Y graph: cached (built in 1546.5 s)
+[21.037 s] orders: Kruskal 0.00 s | 7 attr-aware (theta) 0.00 s | 8 AMST (delta) 0.00 s
+ORDERCHK,vb_gist_k10,kruskal,0,0.1212
+ORDERCHK,vb_gist_k10,akr,0.000,0.1212
+ORDERCHK,vb_gist_k10,akr,0.005,0.1616
+ORDERCHK,vb_gist_k10,akr,0.010,0.1616
+ORDERCHK,vb_gist_k10,akr,0.020,0.1616
+ORDERCHK,vb_gist_k10,akr,0.030,0.1717
+ORDERCHK,vb_gist_k10,akr,0.050,0.2020
+ORDERCHK,vb_gist_k10,akr,0.100,0.2323
+ORDERCHK,vb_gist_k10,mst,1,0.1111
+ORDERCHK,vb_gist_k10,mst,2,0.2121
+ORDERCHK,vb_gist_k10,mst,5,0.2929
+ORDERCHK,vb_gist_k10,mst,10,0.3636
+ORDERCHK,vb_gist_k10,mst,20,0.4444
+ORDERCHK,vb_gist_k10,mst,50,0.5758
+ORDERCHK,vb_gist_k10,mst,100,0.6061
+ORDERCHK,vb_gist_k10,mst,200,0.6061
+[21.037 s] ef grids after clamp to k=10: post=8 pts, two-hop=3 pts
+
+=== vb_gist_k10  k=10  (two-hop methods only on one HNSW graph) ===
+PLOT,vb_gist_k10,acorn1,4096,0.8050,59.82848
+DIST,vb_gist_k10,acorn1,4096,0.8050,22566.7
+  acorn1                     ef=4096   recall 0.8050   59.8285 ms/probe    22566.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,kruskal_acorn1,4096,0.8290,59.84510
+DIST,vb_gist_k10,kruskal_acorn1,4096,0.8290,22585.6
+  kruskal_acorn1             ef=4096   recall 0.8290   59.8451 ms/probe    22585.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.000_acorn1,4096,0.8290,61.74039
+DIST,vb_gist_k10,akr_t0.000_acorn1,4096,0.8290,22585.6
+  akr_t0.000_acorn1          ef=4096   recall 0.8290   61.7404 ms/probe    22585.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.005_acorn1,4096,0.8290,61.81839
+DIST,vb_gist_k10,akr_t0.005_acorn1,4096,0.8290,22585.3
+  akr_t0.005_acorn1          ef=4096   recall 0.8290   61.8184 ms/probe    22585.3 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.010_acorn1,4096,0.8290,61.29885
+DIST,vb_gist_k10,akr_t0.010_acorn1,4096,0.8290,22585.3
+  akr_t0.010_acorn1          ef=4096   recall 0.8290   61.2989 ms/probe    22585.3 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.020_acorn1,4096,0.8290,62.85449
+DIST,vb_gist_k10,akr_t0.020_acorn1,4096,0.8290,22585.3
+  akr_t0.020_acorn1          ef=4096   recall 0.8290   62.8545 ms/probe    22585.3 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.030_acorn1,4096,0.8290,62.82843
+DIST,vb_gist_k10,akr_t0.030_acorn1,4096,0.8290,22585.3
+  akr_t0.030_acorn1          ef=4096   recall 0.8290   62.8284 ms/probe    22585.3 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.050_acorn1,4096,0.8290,62.22569
+DIST,vb_gist_k10,akr_t0.050_acorn1,4096,0.8290,22585.2
+  akr_t0.050_acorn1          ef=4096   recall 0.8290   62.2257 ms/probe    22585.2 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.100_acorn1,4096,0.8290,61.38048
+DIST,vb_gist_k10,akr_t0.100_acorn1,4096,0.8290,22585.2
+  akr_t0.100_acorn1          ef=4096   recall 0.8290   61.3805 ms/probe    22585.2 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d1_acorn1,4096,0.8280,61.11906
+DIST,vb_gist_k10,mst_d1_acorn1,4096,0.8280,22586.7
+  mst_d1_acorn1              ef=4096   recall 0.8280   61.1191 ms/probe    22586.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d2_acorn1,4096,0.8280,59.87967
+DIST,vb_gist_k10,mst_d2_acorn1,4096,0.8280,22586.5
+  mst_d2_acorn1              ef=4096   recall 0.8280   59.8797 ms/probe    22586.5 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d5_acorn1,4096,0.8280,59.97044
+DIST,vb_gist_k10,mst_d5_acorn1,4096,0.8280,22587.1
+  mst_d5_acorn1              ef=4096   recall 0.8280   59.9704 ms/probe    22587.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d10_acorn1,4096,0.8270,63.80659
+DIST,vb_gist_k10,mst_d10_acorn1,4096,0.8270,22586.8
+  mst_d10_acorn1             ef=4096   recall 0.8270   63.8066 ms/probe    22586.8 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d20_acorn1,4096,0.8270,59.85491
+DIST,vb_gist_k10,mst_d20_acorn1,4096,0.8270,22586.3
+  mst_d20_acorn1             ef=4096   recall 0.8270   59.8549 ms/probe    22586.3 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d50_acorn1,4096,0.8270,59.90964
+DIST,vb_gist_k10,mst_d50_acorn1,4096,0.8270,22585.1
+  mst_d50_acorn1             ef=4096   recall 0.8270   59.9096 ms/probe    22585.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d100_acorn1,4096,0.8270,62.38759
+DIST,vb_gist_k10,mst_d100_acorn1,4096,0.8270,22585.1
+  mst_d100_acorn1            ef=4096   recall 0.8270   62.3876 ms/probe    22585.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d200_acorn1,4096,0.8270,62.71802
+DIST,vb_gist_k10,mst_d200_acorn1,4096,0.8270,22585.1
+  mst_d200_acorn1            ef=4096   recall 0.8270   62.7180 ms/probe    22585.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,acorn1,8192,0.8050,156.80880
+DIST,vb_gist_k10,acorn1,8192,0.8050,31097.5
+  acorn1                     ef=8192   recall 0.8050  156.8088 ms/probe    31097.5 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,kruskal_acorn1,8192,0.8290,154.86359
+DIST,vb_gist_k10,kruskal_acorn1,8192,0.8290,31115.8
+  kruskal_acorn1             ef=8192   recall 0.8290  154.8636 ms/probe    31115.8 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.000_acorn1,8192,0.8290,158.34365
+DIST,vb_gist_k10,akr_t0.000_acorn1,8192,0.8290,31115.8
+  akr_t0.000_acorn1          ef=8192   recall 0.8290  158.3436 ms/probe    31115.8 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.005_acorn1,8192,0.8290,157.43338
+DIST,vb_gist_k10,akr_t0.005_acorn1,8192,0.8290,31115.7
+  akr_t0.005_acorn1          ef=8192   recall 0.8290  157.4334 ms/probe    31115.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.010_acorn1,8192,0.8290,158.03781
+DIST,vb_gist_k10,akr_t0.010_acorn1,8192,0.8290,31115.7
+  akr_t0.010_acorn1          ef=8192   recall 0.8290  158.0378 ms/probe    31115.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.020_acorn1,8192,0.8290,158.56340
+DIST,vb_gist_k10,akr_t0.020_acorn1,8192,0.8290,31115.7
+  akr_t0.020_acorn1          ef=8192   recall 0.8290  158.5634 ms/probe    31115.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.030_acorn1,8192,0.8290,157.06427
+DIST,vb_gist_k10,akr_t0.030_acorn1,8192,0.8290,31115.7
+  akr_t0.030_acorn1          ef=8192   recall 0.8290  157.0643 ms/probe    31115.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.050_acorn1,8192,0.8290,157.66799
+DIST,vb_gist_k10,akr_t0.050_acorn1,8192,0.8290,31116.0
+  akr_t0.050_acorn1          ef=8192   recall 0.8290  157.6680 ms/probe    31116.0 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.100_acorn1,8192,0.8290,157.05414
+DIST,vb_gist_k10,akr_t0.100_acorn1,8192,0.8290,31116.4
+  akr_t0.100_acorn1          ef=8192   recall 0.8290  157.0541 ms/probe    31116.4 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d1_acorn1,8192,0.8280,157.08135
+DIST,vb_gist_k10,mst_d1_acorn1,8192,0.8280,31116.5
+  mst_d1_acorn1              ef=8192   recall 0.8280  157.0814 ms/probe    31116.5 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d2_acorn1,8192,0.8280,158.08538
+DIST,vb_gist_k10,mst_d2_acorn1,8192,0.8280,31117.1
+  mst_d2_acorn1              ef=8192   recall 0.8280  158.0854 ms/probe    31117.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d5_acorn1,8192,0.8280,158.92619
+DIST,vb_gist_k10,mst_d5_acorn1,8192,0.8280,31117.1
+  mst_d5_acorn1              ef=8192   recall 0.8280  158.9262 ms/probe    31117.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d10_acorn1,8192,0.8270,156.27330
+DIST,vb_gist_k10,mst_d10_acorn1,8192,0.8270,31116.6
+  mst_d10_acorn1             ef=8192   recall 0.8270  156.2733 ms/probe    31116.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d20_acorn1,8192,0.8270,155.91117
+DIST,vb_gist_k10,mst_d20_acorn1,8192,0.8270,31116.7
+  mst_d20_acorn1             ef=8192   recall 0.8270  155.9112 ms/probe    31116.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d50_acorn1,8192,0.8270,156.77784
+DIST,vb_gist_k10,mst_d50_acorn1,8192,0.8270,31116.0
+  mst_d50_acorn1             ef=8192   recall 0.8270  156.7778 ms/probe    31116.0 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d100_acorn1,8192,0.8270,155.65409
+DIST,vb_gist_k10,mst_d100_acorn1,8192,0.8270,31115.9
+  mst_d100_acorn1            ef=8192   recall 0.8270  155.6541 ms/probe    31115.9 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d200_acorn1,8192,0.8270,155.86833
+DIST,vb_gist_k10,mst_d200_acorn1,8192,0.8270,31115.9
+  mst_d200_acorn1            ef=8192   recall 0.8270  155.8683 ms/probe    31115.9 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,acorn1,16384,0.8050,452.64886
+DIST,vb_gist_k10,acorn1,16384,0.8050,41362.9
+  acorn1                     ef=16384  recall 0.8050  452.6489 ms/probe    41362.9 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,kruskal_acorn1,16384,0.8290,451.37311
+DIST,vb_gist_k10,kruskal_acorn1,16384,0.8290,41381.9
+  kruskal_acorn1             ef=16384  recall 0.8290  451.3731 ms/probe    41381.9 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.000_acorn1,16384,0.8290,449.56193
+DIST,vb_gist_k10,akr_t0.000_acorn1,16384,0.8290,41381.9
+  akr_t0.000_acorn1          ef=16384  recall 0.8290  449.5619 ms/probe    41381.9 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.005_acorn1,16384,0.8290,448.99731
+DIST,vb_gist_k10,akr_t0.005_acorn1,16384,0.8290,41382.2
+  akr_t0.005_acorn1          ef=16384  recall 0.8290  448.9973 ms/probe    41382.2 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.010_acorn1,16384,0.8290,449.36337
+DIST,vb_gist_k10,akr_t0.010_acorn1,16384,0.8290,41382.2
+  akr_t0.010_acorn1          ef=16384  recall 0.8290  449.3634 ms/probe    41382.2 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.020_acorn1,16384,0.8290,449.81599
+DIST,vb_gist_k10,akr_t0.020_acorn1,16384,0.8290,41382.2
+  akr_t0.020_acorn1          ef=16384  recall 0.8290  449.8160 ms/probe    41382.2 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.030_acorn1,16384,0.8290,449.21621
+DIST,vb_gist_k10,akr_t0.030_acorn1,16384,0.8290,41382.7
+  akr_t0.030_acorn1          ef=16384  recall 0.8290  449.2162 ms/probe    41382.7 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.050_acorn1,16384,0.8290,436.44805
+DIST,vb_gist_k10,akr_t0.050_acorn1,16384,0.8290,41382.6
+  akr_t0.050_acorn1          ef=16384  recall 0.8290  436.4480 ms/probe    41382.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,akr_t0.100_acorn1,16384,0.8290,448.23067
+DIST,vb_gist_k10,akr_t0.100_acorn1,16384,0.8290,41382.6
+  akr_t0.100_acorn1          ef=16384  recall 0.8290  448.2307 ms/probe    41382.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d1_acorn1,16384,0.8280,445.12417
+DIST,vb_gist_k10,mst_d1_acorn1,16384,0.8280,41383.4
+  mst_d1_acorn1              ef=16384  recall 0.8280  445.1242 ms/probe    41383.4 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d2_acorn1,16384,0.8280,453.17957
+DIST,vb_gist_k10,mst_d2_acorn1,16384,0.8280,41383.6
+  mst_d2_acorn1              ef=16384  recall 0.8280  453.1796 ms/probe    41383.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d5_acorn1,16384,0.8280,451.26042
+DIST,vb_gist_k10,mst_d5_acorn1,16384,0.8280,41383.6
+  mst_d5_acorn1              ef=16384  recall 0.8280  451.2604 ms/probe    41383.6 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d10_acorn1,16384,0.8270,454.54105
+DIST,vb_gist_k10,mst_d10_acorn1,16384,0.8270,41383.1
+  mst_d10_acorn1             ef=16384  recall 0.8270  454.5411 ms/probe    41383.1 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d20_acorn1,16384,0.8270,450.69932
+DIST,vb_gist_k10,mst_d20_acorn1,16384,0.8270,41382.5
+  mst_d20_acorn1             ef=16384  recall 0.8270  450.6993 ms/probe    41382.5 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d50_acorn1,16384,0.8270,450.02203
+DIST,vb_gist_k10,mst_d50_acorn1,16384,0.8270,41381.2
+  mst_d50_acorn1             ef=16384  recall 0.8270  450.0220 ms/probe    41381.2 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d100_acorn1,16384,0.8270,450.36625
+DIST,vb_gist_k10,mst_d100_acorn1,16384,0.8270,41380.8
+  mst_d100_acorn1            ef=16384  recall 0.8270  450.3663 ms/probe    41380.8 dist/probe  (order 0.00 s)
+PLOT,vb_gist_k10,mst_d200_acorn1,16384,0.8270,442.96083
+DIST,vb_gist_k10,mst_d200_acorn1,16384,0.8270,41380.8
+  mst_d200_acorn1            ef=16384  recall 0.8270  442.9608 ms/probe    41380.8 dist/probe  (order 0.00 s)
+
+[3452.127 s] Done

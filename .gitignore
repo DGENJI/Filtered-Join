@@ -17,3 +17,10 @@
 /tests/test
 /tests/gtest/
 faiss/python/swigfaiss_avx2.swig
+
+# local build / env / large artifacts
+/build/
+/venv/
+/baseline_hnsw.json
+/explore/explore_join
+/explore/pure_join

@@ -1,0 +1,27 @@
+[1.177 s] X = query (10000 x 128), Y = base (1000000)
+[1.188 s] filter attr==1, selectivity = 4.99% (49920/1000000), gamma = 20 (1/sel rule), M = 32, M_beta = 32
+[3.112 s] loaded cached ACORN-gamma index (/home/zjc/theta/dataset/sift/acorn_cache/acorn_ny1000000_M32_g20_Mb32_C20.faissindex) in 1.9 s
+[3.112 s] ACORN-gamma ready (efConstruction = M*gamma = 640)
+[3.113 s] loaded cached exact GT (/home/zjc/theta/dataset/sift/gt_cache/filt_join_nx10000_ny1000000_C20c1_k100_nq1000.ivecs)
+
+=== acorn_join_k100_sel5  k=100 ef=128  (|X|=10000, |Y|=1000000, sel=4.99%, gamma=20) ===
+  acorn_gamma                recall = 0.9468  join = 12.900 s  (1.2900 ms/pt)
+PLOT,acorn_join_k100_sel5,acorn_gamma,128,0.9468,1.28999
+
+=== acorn_join_k100_sel5  k=100 ef=256  (|X|=10000, |Y|=1000000, sel=4.99%, gamma=20) ===
+  acorn_gamma                recall = 0.9841  join = 23.942 s  (2.3942 ms/pt)
+PLOT,acorn_join_k100_sel5,acorn_gamma,256,0.9841,2.39420
+
+=== acorn_join_k100_sel5  k=100 ef=512  (|X|=10000, |Y|=1000000, sel=4.99%, gamma=20) ===
+  acorn_gamma                recall = 0.9960  join = 45.429 s  (4.5429 ms/pt)
+PLOT,acorn_join_k100_sel5,acorn_gamma,512,0.9960,4.54285
+
+=== acorn_join_k100_sel5  k=100 ef=1024  (|X|=10000, |Y|=1000000, sel=4.99%, gamma=20) ===
+  acorn_gamma                recall = 0.9991  join = 78.327 s  (7.8327 ms/pt)
+PLOT,acorn_join_k100_sel5,acorn_gamma,1024,0.9991,7.83269
+
+=== acorn_join_k100_sel5  k=100 ef=2048  (|X|=10000, |Y|=1000000, sel=4.99%, gamma=20) ===
+  acorn_gamma                recall = 0.9998  join = 155.941 s  (15.5941 ms/pt)
+PLOT,acorn_join_k100_sel5,acorn_gamma,2048,0.9998,15.59414
+
+[319.669 s] Done (ACORN-gamma)

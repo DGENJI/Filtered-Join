@@ -1,0 +1,14 @@
+### prior run finished, starting full comparison 15:56:20
+===== query sift 15:56:20
+----- done (58 rows)
+===== query glove 15:58:08
+----- done (58 rows)
+===== query gist 16:00:11
+----- done (58 rows)
+===== subset sift 16:03:29
+----- done (58 rows)
+===== subset glove 16:50:50
+----- done (58 rows)
+===== subset gist 17:42:37
+----- done (58 rows)
+ALL DONE 19:13:36

@@ -1,0 +1,40 @@
+=== prebuild (graphs + window orders; nothing here is timed) ===
+[0.410 s] base loaded (1000000 x 128)
+[1.157 s] HNSW Y graph: cached
+[1.158 s] ACORN-gamma g=2: cached
+[1.158 s] ACORN-gamma g=5: cached
+[1.158 s] ACORN-gamma g=10: cached
+[1.158 s] ACORN-gamma g=20: cached
+[1.158 s] ACORN-gamma g=64: cached
+[1.160 s] X = self (1000000 points)
+[1.206 s] Kruskal order: cached
+[1.206 s] AMST orders: all 8 cached
+
+[1.206 s] prebuild done for case 'self'
+
+=== sweep: 8 selectivities x k in 10 100, 9 methods ===
+[skip] k=10 nclass=2
+[skip] k=10 nclass=5
+[skip] k=10 nclass=10
+[skip] k=10 nclass=20
+[skip] k=10 nclass=100
+[skip] k=10 nclass=200
+[skip] k=10 nclass=500
+[skip] k=10 nclass=1000
+[skip] k=100 nclass=2
+
+===== SIFT x SIFT  k=100  nclass=5 (sel 20%)  02:17:11 =====
+[0.101 s] X=base(1000000) Y=base(1000000) k=100  sel=20.000% (nclass=5)  gamma=5  delta=5  efC=200
+[0.535 s] HNSW Y index loaded in 0.4 s (built in 286.4 s)
+[1.361 s] ACORN-gamma index loaded in 0.8 s (built in 103.9 s)
+[1.382 s] orders loaded: AMST same-label 67.3% (built 77.1 s) | Kruskal same-label 20.0% (built 2.5 s)
+[1.383 s] GT ready
+[1.387 s] ef grids: post=8 pts, acorn1=4 pts, acorn_gamma=4 pts
+--- index cost (graph = adjacency only; total adds the shared vectors; build times measured with OMP_NUM_THREADS=32) ---
+  HNSW over Y        build    286.4 s   graph    252.1 MB   total    748.0 MB
+  ACORN-g over Y     build    103.9 s   graph    336.3 MB   total    824.6 MB
+  MST order over X   build    77.10 s   graph      7.6 MB   total      7.6 MB
+  Kruskal order / X  build     2.45 s   graph      7.6 MB   total      7.6 MB
+=== self_k100_c5  sel=20.000%  gamma=5  delta=5 ===
+  hnsw_post              ef=200    recall 0.4088    0.3922 ms/pt       4181 dist/pt  (search 0.3922 + order 0.0000)
+  kruskal_post           ef=200    recall 0.4088    0.3300 ms/pt       4179 dist/pt  (search 0.3275 + order 0.0025)
