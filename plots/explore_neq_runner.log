@@ -1,0 +1,13 @@
+##### q_sift.log  23:35:38
+   rows=44  done=1
+##### q_glove.log  23:37:29
+   rows=44  done=1
+##### q_gist.log  23:40:20
+   rows=44  done=1
+##### s_sift.log  23:46:51
+   rows=22  done=1
+##### s_glove.log  00:05:32
+   rows=22  done=1
+##### s_gist.log  00:30:13
+   rows=22  done=1
+ALL DONE 01:21:29

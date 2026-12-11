@@ -1,0 +1,7 @@
+[0.737 s] q_glove  Y=1193514  X=99  k=100
+OVERLAP,q_glove,kruskal_combo,parent_window=0.0183,seedset=0.0721,seeds=542.8
+OVERLAP,q_glove,kruskal_step3,parent_window=0.0183,seedset=0.2010,seeds=1932.9
+OVERLAP,q_glove,amst_combo,parent_window=0.1773,seedset=0.2238,seeds=620.4
+OVERLAP,q_glove,amst_step3,parent_window=0.1773,seedset=0.2679,seeds=1080.8
+
+[0.762 s] Done

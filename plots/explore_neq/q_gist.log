@@ -1,0 +1,140 @@
+  NEQ GT 100 / 100
+  NEQ GT check probe 0: 10/10
+  NEQ GT check probe 50: 10/10
+  NEQ GT check probe 99: 10/10
+[44.111 s] NEQ ground truth computed -> /home/zjc/theta/dataset/vb_gist/gt_cache/gt100_neq_nx100.ivecs
+[44.111 s] q_gist  Y=1000000  X=100  k=100
+PLOT,q_gist,n_fresh_beam,100,0.8174,1.08219
+DIST,q_gist,n_fresh_beam,100,0.8174,3263.5
+  n_fresh_beam             ef=100    recall 0.8174    1.0822 ms     3263.5 dist
+PLOT,q_gist,n_fresh_beam,128,0.8530,1.34162
+DIST,q_gist,n_fresh_beam,128,0.8530,3989.7
+  n_fresh_beam             ef=128    recall 0.8530    1.3416 ms     3989.7 dist
+PLOT,q_gist,n_fresh_beam,256,0.9337,2.49195
+DIST,q_gist,n_fresh_beam,256,0.9337,6933.1
+  n_fresh_beam             ef=256    recall 0.9337    2.4920 ms     6933.1 dist
+PLOT,q_gist,n_fresh_beam,512,0.9719,4.33364
+DIST,q_gist,n_fresh_beam,512,0.9719,11970.5
+  n_fresh_beam             ef=512    recall 0.9719    4.3336 ms    11970.5 dist
+PLOT,q_gist,n_fresh_beam,1024,0.9891,7.09831
+DIST,q_gist,n_fresh_beam,1024,0.9891,20242.9
+  n_fresh_beam             ef=1024   recall 0.9891    7.0983 ms    20242.9 dist
+PLOT,q_gist,n_fresh_beam,2048,0.9951,11.90075
+DIST,q_gist,n_fresh_beam,2048,0.9951,33615.0
+  n_fresh_beam             ef=2048   recall 0.9951   11.9007 ms    33615.0 dist
+PLOT,q_gist,n_fresh_2hop,100,0.4829,2.59055
+DIST,q_gist,n_fresh_2hop,100,0.4829,6053.3
+  n_fresh_2hop             ef=100    recall 0.4829    2.5906 ms     6053.3 dist
+PLOT,q_gist,n_fresh_2hop,128,0.5350,3.25500
+DIST,q_gist,n_fresh_2hop,128,0.5350,7308.8
+  n_fresh_2hop             ef=128    recall 0.5350    3.2550 ms     7308.8 dist
+PLOT,q_gist,n_fresh_2hop,256,0.6785,6.48320
+DIST,q_gist,n_fresh_2hop,256,0.6785,12610.8
+  n_fresh_2hop             ef=256    recall 0.6785    6.4832 ms    12610.8 dist
+PLOT,q_gist,n_fresh_2hop,512,0.8131,13.87000
+DIST,q_gist,n_fresh_2hop,512,0.8131,22044.0
+  n_fresh_2hop             ef=512    recall 0.8131   13.8700 ms    22044.0 dist
+PLOT,q_gist,n_fresh_2hop,1024,0.9036,33.22217
+DIST,q_gist,n_fresh_2hop,1024,0.9036,37730.4
+  n_fresh_2hop             ef=1024   recall 0.9036   33.2222 ms    37730.4 dist
+PLOT,q_gist,n_fresh_2hop,2048,0.9590,80.46301
+DIST,q_gist,n_fresh_2hop,2048,0.9590,62341.0
+  n_fresh_2hop             ef=2048   recall 0.9590   80.4630 ms    62341.0 dist
+PLOT,q_gist,n_sj_beam,100,0.8185,1.13301
+DIST,q_gist,n_sj_beam,100,0.8185,3330.9
+  n_sj_beam                ef=100    recall 0.8185    1.1330 ms     3330.9 dist
+PLOT,q_gist,n_sj_beam,128,0.8529,1.36452
+DIST,q_gist,n_sj_beam,128,0.8529,4052.1
+  n_sj_beam                ef=128    recall 0.8529    1.3645 ms     4052.1 dist
+PLOT,q_gist,n_sj_beam,256,0.9341,2.43004
+DIST,q_gist,n_sj_beam,256,0.9341,6998.8
+  n_sj_beam                ef=256    recall 0.9341    2.4300 ms     6998.8 dist
+PLOT,q_gist,n_sj_beam,512,0.9719,4.31693
+DIST,q_gist,n_sj_beam,512,0.9719,12031.6
+  n_sj_beam                ef=512    recall 0.9719    4.3169 ms    12031.6 dist
+PLOT,q_gist,n_sj_beam,1024,0.9891,7.39371
+DIST,q_gist,n_sj_beam,1024,0.9891,20294.3
+  n_sj_beam                ef=1024   recall 0.9891    7.3937 ms    20294.3 dist
+PLOT,q_gist,n_sj_beam,2048,0.9949,12.42055
+DIST,q_gist,n_sj_beam,2048,0.9949,33652.6
+  n_sj_beam                ef=2048   recall 0.9949   12.4206 ms    33652.6 dist
+PLOT,q_gist,n_sj_2hop,100,0.4875,2.70240
+DIST,q_gist,n_sj_2hop,100,0.4875,6044.8
+  n_sj_2hop                ef=100    recall 0.4875    2.7024 ms     6044.8 dist
+PLOT,q_gist,n_sj_2hop,128,0.5324,3.37664
+DIST,q_gist,n_sj_2hop,128,0.5324,7216.0
+  n_sj_2hop                ef=128    recall 0.5324    3.3766 ms     7216.0 dist
+PLOT,q_gist,n_sj_2hop,256,0.6785,6.68993
+DIST,q_gist,n_sj_2hop,256,0.6785,12582.0
+  n_sj_2hop                ef=256    recall 0.6785    6.6899 ms    12582.0 dist
+PLOT,q_gist,n_sj_2hop,512,0.8131,14.33044
+DIST,q_gist,n_sj_2hop,512,0.8131,22038.3
+  n_sj_2hop                ef=512    recall 0.8131   14.3304 ms    22038.3 dist
+PLOT,q_gist,n_sj_2hop,1024,0.9096,32.57494
+DIST,q_gist,n_sj_2hop,1024,0.9096,37755.3
+  n_sj_2hop                ef=1024   recall 0.9096   32.5749 ms    37755.3 dist
+PLOT,q_gist,n_sj_2hop,2048,0.9599,81.86142
+DIST,q_gist,n_sj_2hop,2048,0.9599,62396.2
+  n_sj_2hop                ef=2048   recall 0.9599   81.8614 ms    62396.2 dist
+PLOT,q_gist,n_combo_beam,100,0.8199,1.33330
+DIST,q_gist,n_combo_beam,100,0.8199,3821.8
+  n_combo_beam             ef=100    recall 0.8199    1.3333 ms     3821.8 dist
+PLOT,q_gist,n_combo_beam,128,0.8544,1.58204
+DIST,q_gist,n_combo_beam,128,0.8544,4552.7
+  n_combo_beam             ef=128    recall 0.8544    1.5820 ms     4552.7 dist
+PLOT,q_gist,n_combo_beam,256,0.9346,2.67185
+DIST,q_gist,n_combo_beam,256,0.9346,7464.6
+  n_combo_beam             ef=256    recall 0.9346    2.6718 ms     7464.6 dist
+PLOT,q_gist,n_combo_beam,512,0.9720,4.55606
+DIST,q_gist,n_combo_beam,512,0.9720,12458.1
+  n_combo_beam             ef=512    recall 0.9720    4.5561 ms    12458.1 dist
+PLOT,q_gist,n_combo_beam,1024,0.9892,7.72333
+DIST,q_gist,n_combo_beam,1024,0.9892,20681.7
+  n_combo_beam             ef=1024   recall 0.9892    7.7233 ms    20681.7 dist
+PLOT,q_gist,n_combo_beam,2048,0.9949,12.91680
+DIST,q_gist,n_combo_beam,2048,0.9949,33985.1
+  n_combo_beam             ef=2048   recall 0.9949   12.9168 ms    33985.1 dist
+PLOT,q_gist,n_combo_2hop,100,0.4880,2.83083
+DIST,q_gist,n_combo_2hop,100,0.4880,6337.1
+  n_combo_2hop             ef=100    recall 0.4880    2.8308 ms     6337.1 dist
+PLOT,q_gist,n_combo_2hop,128,0.5402,3.45271
+DIST,q_gist,n_combo_2hop,128,0.5402,7623.2
+  n_combo_2hop             ef=128    recall 0.5402    3.4527 ms     7623.2 dist
+PLOT,q_gist,n_combo_2hop,256,0.6902,6.91235
+DIST,q_gist,n_combo_2hop,256,0.6902,13017.6
+  n_combo_2hop             ef=256    recall 0.6902    6.9124 ms    13017.6 dist
+PLOT,q_gist,n_combo_2hop,512,0.8191,14.87550
+DIST,q_gist,n_combo_2hop,512,0.8191,22445.7
+  n_combo_2hop             ef=512    recall 0.8191   14.8755 ms    22445.7 dist
+PLOT,q_gist,n_combo_2hop,1024,0.9081,32.75338
+DIST,q_gist,n_combo_2hop,1024,0.9081,38120.4
+  n_combo_2hop             ef=1024   recall 0.9081   32.7534 ms    38120.4 dist
+PLOT,q_gist,n_combo_2hop,2048,0.9618,80.12328
+DIST,q_gist,n_combo_2hop,2048,0.9618,62634.7
+  n_combo_2hop             ef=2048   recall 0.9618   80.1233 ms    62634.7 dist
+PLOT,q_gist,n_exact,100,1.0000,159.54072
+DIST,q_gist,n_exact,100,1.0000,913283.2
+  n_exact                  ef=100    recall 1.0000  159.5407 ms   913283.2 dist
+PLOT,q_gist,n_bexact,100,0.9997,19.10154
+DIST,q_gist,n_bexact,100,0.9997,1000000.0
+  n_bexact                 ef=100    recall 0.9997   19.1015 ms  1000000.0 dist
+PLOT,q_gist,n_vbase,100,0.9512,2.73049
+DIST,q_gist,n_vbase,100,0.9512,7950.9
+  n_vbase                  ef=100    recall 0.9512    2.7305 ms     7950.9 dist  (term_cond=50)
+PLOT,q_gist,n_vbase,128,0.9591,3.05387
+DIST,q_gist,n_vbase,128,0.9591,8889.7
+  n_vbase                  ef=128    recall 0.9591    3.0539 ms     8889.7 dist  (term_cond=50)
+PLOT,q_gist,n_vbase,256,0.9759,4.18921
+DIST,q_gist,n_vbase,256,0.9759,11976.4
+  n_vbase                  ef=256    recall 0.9759    4.1892 ms    11976.4 dist  (term_cond=50)
+PLOT,q_gist,n_vbase,512,0.9855,5.83827
+DIST,q_gist,n_vbase,512,0.9855,16654.1
+  n_vbase                  ef=512    recall 0.9855    5.8383 ms    16654.1 dist  (term_cond=50)
+PLOT,q_gist,n_vbase,1024,0.9927,8.65055
+DIST,q_gist,n_vbase,1024,0.9927,24029.3
+  n_vbase                  ef=1024   recall 0.9927    8.6505 ms    24029.3 dist  (term_cond=50)
+PLOT,q_gist,n_vbase,2048,0.9961,13.31772
+DIST,q_gist,n_vbase,2048,0.9961,36139.3
+  n_vbase                  ef=2048   recall 0.9961   13.3177 ms    36139.3 dist  (term_cond=50)
+
+[263.736 s] Done

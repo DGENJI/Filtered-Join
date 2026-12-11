@@ -1,0 +1,14 @@
+[2.236 s] NEQ ground truth loaded from /home/zjc/theta/dataset/vb_glove/subset/gt_cache/gt100_neq_nx10000.ivecs
+[2.236 s] subset_glove  Y=1193514  X=10000  k=100
+OVERLAP,subset_glove,kruskal_combo,parent_window=0.1391,seedset=0.2206,seeds=370.2
+OVERLAP,subset_glove,kruskal_step3,parent_window=0.1391,seedset=0.3748,seeds=916.5
+OVERLAP,subset_glove,amst_combo,parent_window=0.1527,seedset=0.2380,seeds=587.9
+OVERLAP,subset_glove,amst_step3,parent_window=0.1527,seedset=0.5707,seeds=1763.2
+PLOT,subset_glove,n_oracle_beam,100,1.0000,0.35400
+DIST,subset_glove,n_oracle_beam,100,1.0000,3729.3
+  n_oracle_beam            ef=100    recall 1.0000    0.3540 ms     3729.3 dist
+PLOT,subset_glove,n_oracle_beam,256,1.0000,0.90784
+DIST,subset_glove,n_oracle_beam,256,1.0000,8792.2
+  n_oracle_beam            ef=256    recall 1.0000    0.9078 ms     8792.2 dist
+
+[19.842 s] Done

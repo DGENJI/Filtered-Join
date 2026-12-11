@@ -1,0 +1,7 @@
+[1.554 s] q_gist  Y=1000000  X=100  k=100
+OVERLAP,q_gist,kruskal_combo,parent_window=0.0046,seedset=0.0118,seeds=606.3
+OVERLAP,q_gist,kruskal_step3,parent_window=0.0046,seedset=0.0128,seeds=948.3
+OVERLAP,q_gist,amst_combo,parent_window=0.0065,seedset=0.0099,seeds=612.3
+OVERLAP,q_gist,amst_step3,parent_window=0.0065,seedset=0.0134,seeds=1107.8
+
+[1.579 s] Done

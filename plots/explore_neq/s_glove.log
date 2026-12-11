@@ -1,0 +1,75 @@
+  NEQ GT 2048 / 10000
+  NEQ GT 4096 / 10000
+  NEQ GT 6144 / 10000
+  NEQ GT 8192 / 10000
+  NEQ GT 10000 / 10000
+[269.797 s] NEQ ground truth computed -> /home/zjc/theta/dataset/vb_glove/subset/gt_cache/gt100_neq_nx10000.ivecs
+[269.797 s] s_glove  Y=1193514  X=10000  k=100
+PLOT,s_glove,n_fresh_beam,100,0.7834,0.56909
+DIST,s_glove,n_fresh_beam,100,0.7834,4003.0
+  n_fresh_beam             ef=100    recall 0.7834    0.5691 ms     4003.0 dist
+PLOT,s_glove,n_fresh_beam,256,0.8760,1.45539
+DIST,s_glove,n_fresh_beam,256,0.8760,9020.8
+  n_fresh_beam             ef=256    recall 0.8760    1.4554 ms     9020.8 dist
+PLOT,s_glove,n_fresh_beam,1024,0.9480,5.44466
+DIST,s_glove,n_fresh_beam,1024,0.9480,30596.3
+  n_fresh_beam             ef=1024   recall 0.9480    5.4447 ms    30596.3 dist
+PLOT,s_glove,n_fresh_2hop,100,0.4948,1.39390
+DIST,s_glove,n_fresh_2hop,100,0.4948,5065.7
+  n_fresh_2hop             ef=100    recall 0.4948    1.3939 ms     5065.7 dist
+PLOT,s_glove,n_fresh_2hop,256,0.6647,3.71533
+DIST,s_glove,n_fresh_2hop,256,0.6647,10081.8
+  n_fresh_2hop             ef=256    recall 0.6647    3.7153 ms    10081.8 dist
+PLOT,s_glove,n_fresh_2hop,1024,0.8387,22.08438
+DIST,s_glove,n_fresh_2hop,1024,0.8387,29880.0
+  n_fresh_2hop             ef=1024   recall 0.8387   22.0844 ms    29880.0 dist
+PLOT,s_glove,n_sj_beam,100,0.8007,0.57489
+DIST,s_glove,n_sj_beam,100,0.8007,3985.9
+  n_sj_beam                ef=100    recall 0.8007    0.5749 ms     3985.9 dist
+PLOT,s_glove,n_sj_beam,256,0.8900,1.46692
+DIST,s_glove,n_sj_beam,256,0.8900,8991.1
+  n_sj_beam                ef=256    recall 0.8900    1.4669 ms     8991.1 dist
+PLOT,s_glove,n_sj_beam,1024,0.9517,5.41177
+DIST,s_glove,n_sj_beam,1024,0.9517,30582.5
+  n_sj_beam                ef=1024   recall 0.9517    5.4118 ms    30582.5 dist
+PLOT,s_glove,n_sj_2hop,100,0.5327,1.25818
+DIST,s_glove,n_sj_2hop,100,0.5327,4847.2
+  n_sj_2hop                ef=100    recall 0.5327    1.2582 ms     4847.2 dist
+PLOT,s_glove,n_sj_2hop,256,0.6910,3.70075
+DIST,s_glove,n_sj_2hop,256,0.6910,10047.7
+  n_sj_2hop                ef=256    recall 0.6910    3.7007 ms    10047.7 dist
+PLOT,s_glove,n_sj_2hop,1024,0.8584,22.28398
+DIST,s_glove,n_sj_2hop,1024,0.8584,30419.9
+  n_sj_2hop                ef=1024   recall 0.8584   22.2840 ms    30419.9 dist
+PLOT,s_glove,n_combo_beam,100,0.8057,0.58716
+DIST,s_glove,n_combo_beam,100,0.8057,4197.3
+  n_combo_beam             ef=100    recall 0.8057    0.5872 ms     4197.3 dist
+PLOT,s_glove,n_combo_beam,256,0.8916,1.45906
+DIST,s_glove,n_combo_beam,256,0.8916,9146.6
+  n_combo_beam             ef=256    recall 0.8916    1.4591 ms     9146.6 dist
+PLOT,s_glove,n_combo_beam,1024,0.9520,5.54337
+DIST,s_glove,n_combo_beam,1024,0.9520,30663.8
+  n_combo_beam             ef=1024   recall 0.9520    5.5434 ms    30663.8 dist
+PLOT,s_glove,n_combo_2hop,100,0.5569,1.31881
+DIST,s_glove,n_combo_2hop,100,0.5569,4937.8
+  n_combo_2hop             ef=100    recall 0.5569    1.3188 ms     4937.8 dist
+PLOT,s_glove,n_combo_2hop,256,0.7021,3.71212
+DIST,s_glove,n_combo_2hop,256,0.7021,10087.4
+  n_combo_2hop             ef=256    recall 0.7021    3.7121 ms    10087.4 dist
+PLOT,s_glove,n_combo_2hop,1024,0.8615,22.42258
+DIST,s_glove,n_combo_2hop,1024,0.8615,30530.1
+  n_combo_2hop             ef=1024   recall 0.8615   22.4226 ms    30530.1 dist
+PLOT,s_glove,n_bexact,100,1.0000,5.49994
+DIST,s_glove,n_bexact,100,1.0000,1193514.0
+  n_bexact                 ef=100    recall 1.0000    5.4999 ms  1193514.0 dist
+PLOT,s_glove,n_vbase,100,0.8789,1.59949
+DIST,s_glove,n_vbase,100,0.8789,9207.3
+  n_vbase                  ef=100    recall 0.8789    1.5995 ms     9207.3 dist  (term_cond=50)
+PLOT,s_glove,n_vbase,256,0.9124,2.64082
+DIST,s_glove,n_vbase,256,0.9124,14675.7
+  n_vbase                  ef=256    recall 0.9124    2.6408 ms    14675.7 dist  (term_cond=50)
+PLOT,s_glove,n_vbase,1024,0.9543,6.66801
+DIST,s_glove,n_vbase,1024,0.9543,35627.4
+  n_vbase                  ef=1024   recall 0.9543    6.6680 ms    35627.4 dist  (term_cond=50)
+
+[1480.547 s] Done

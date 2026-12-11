@@ -1,0 +1,4 @@
+OVERLAP,s_glove,kruskal_combo,parent_window=0.1391,seedset=0.2206,seeds=370.2,same_label_parent=0.0744,parent_ans_fail_filter=0.0708,dist_parent_over_dist_kth=1.036
+OVERLAP,s_glove,kruskal_step3,parent_window=0.1391,seedset=0.3748,seeds=916.5,same_label_parent=0.0744,parent_ans_fail_filter=0.0708,dist_parent_over_dist_kth=1.036
+OVERLAP,s_glove,amst_combo,parent_window=0.1527,seedset=0.2380,seeds=587.9,same_label_parent=0.4987,parent_ans_fail_filter=0.0077,dist_parent_over_dist_kth=1.069
+OVERLAP,s_glove,amst_step3,parent_window=0.1527,seedset=0.5707,seeds=1763.2,same_label_parent=0.4987,parent_ans_fail_filter=0.0077,dist_parent_over_dist_kth=1.069

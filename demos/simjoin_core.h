@@ -94,18 +94,17 @@ enum class FilterMode { POST, ACORN };
 //                    ACORN -> "acorn"     / "simjoin_acorn".
 
 
-std::vector<tableint> filtered_slide(
+// Any predicate keep(internal_id) -> bool. filtered_slide below is this with
+// the label-equality predicate, so every existing caller runs the same code.
+template <typename KeepFn>
+std::vector<tableint> filtered_slide_if(
         hnswlib::HierarchicalNSW<float>& index,
         const void* query,
         size_t k,
         size_t ef,
         const std::vector<tableint>& seeds,
-        const std::vector<int>& internal_attr,
-        int c,
+        const KeepFn& keep,
         FilterMode mode) {
-    auto keep = [&internal_attr, c](unsigned int id) {
-        return internal_attr[id] == c;
-    };
     // Same rule as kjoin_slide / join_slide: the parent window is only a warm
     // start, never a replacement for the descent. Seeding the base layer with
     // the parent window ALONE strands the search in the parent's basin and
@@ -141,6 +140,21 @@ std::vector<tableint> filtered_slide(
         }
     }
     return out;
+}
+
+std::vector<tableint> filtered_slide(
+        hnswlib::HierarchicalNSW<float>& index,
+        const void* query,
+        size_t k,
+        size_t ef,
+        const std::vector<tableint>& seeds,
+        const std::vector<int>& internal_attr,
+        int c,
+        FilterMode mode) {
+    auto keep = [&internal_attr, c](unsigned int id) {
+        return internal_attr[id] == c;
+    };
+    return filtered_slide_if(index, query, k, ef, seeds, keep, mode);
 }
 
 std::vector<tableint> filtered_fresh(

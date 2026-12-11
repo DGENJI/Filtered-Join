@@ -1,0 +1,7 @@
+[1.655 s] subset_gist  Y=1000000  X=10000  k=100
+OVERLAP,subset_gist,kruskal_combo,parent_window=0.0125,seedset=0.0384,seeds=607.5
+OVERLAP,subset_gist,kruskal_step3,parent_window=0.0125,seedset=0.0657,seeds=1387.6
+OVERLAP,subset_gist,amst_combo,parent_window=0.0602,seedset=0.0771,seeds=614.2
+OVERLAP,subset_gist,amst_step3,parent_window=0.0602,seedset=0.1231,seeds=1894.9
+
+[8.679 s] Done

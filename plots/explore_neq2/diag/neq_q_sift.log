@@ -1,0 +1,14 @@
+[0.368 s] NEQ ground truth loaded from /home/zjc/theta/dataset/vb_sift/gt_cache/gt100_neq_nx100.ivecs
+[0.368 s] q_sift  Y=1000000  X=100  k=100
+OVERLAP,q_sift,kruskal_combo,parent_window=0.0061,seedset=0.0152,seeds=514.2
+OVERLAP,q_sift,kruskal_step3,parent_window=0.0061,seedset=0.0155,seeds=704.9
+OVERLAP,q_sift,amst_combo,parent_window=0.0043,seedset=0.0094,seeds=523.4
+OVERLAP,q_sift,amst_step3,parent_window=0.0043,seedset=0.0100,seeds=870.7
+PLOT,q_sift,n_oracle_beam,100,1.0000,0.17662
+DIST,q_sift,n_oracle_beam,100,1.0000,2555.5
+  n_oracle_beam            ef=100    recall 1.0000    0.1766 ms     2555.5 dist
+PLOT,q_sift,n_oracle_beam,256,1.0000,0.40468
+DIST,q_sift,n_oracle_beam,256,1.0000,5417.9
+  n_oracle_beam            ef=256    recall 1.0000    0.4047 ms     5417.9 dist
+
+[0.445 s] Done

@@ -24,3 +24,5 @@ faiss/python/swigfaiss_avx2.swig
 /baseline_hnsw.json
 /explore/explore_join
 /explore/pure_join
+/explore/explore_join[0-9]*
+!/explore/explore_join.cpp*

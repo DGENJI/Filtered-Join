@@ -1,0 +1,7 @@
+[0.567 s] subset_glove  Y=1193514  X=10000  k=100
+OVERLAP,subset_glove,kruskal_combo,parent_window=0.0205,seedset=0.0616,seeds=387.1
+OVERLAP,subset_glove,kruskal_step3,parent_window=0.0205,seedset=0.1729,seeds=1386.5
+OVERLAP,subset_glove,amst_combo,parent_window=0.1790,seedset=0.2287,seeds=579.8
+OVERLAP,subset_glove,amst_step3,parent_window=0.1790,seedset=0.3955,seeds=2218.9
+
+[5.834 s] Done

@@ -1,0 +1,6 @@
+[0.765 s] s_glove  Y=1193514  X=10000  k=100
+PLOT,s_glove,vbase,100,0.8851,45.53139
+DIST,s_glove,vbase,100,0.8851,215213.5
+  vbase                    ef=100    recall 0.8851   45.5314 ms   215213.5 dist  (term_cond=50)
+
+[457.363 s] Done

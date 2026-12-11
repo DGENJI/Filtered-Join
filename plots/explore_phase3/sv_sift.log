@@ -1,0 +1,6 @@
+[0.505 s] s_sift  Y=1000000  X=10000  k=100
+PLOT,s_sift,vbase,100,0.9992,25.89776
+DIST,s_sift,vbase,100,0.9992,141982.6
+  vbase                    ef=100    recall 0.9992   25.8978 ms   141982.6 dist  (term_cond=50)
+
+[260.155 s] Done

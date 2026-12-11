@@ -1,0 +1,6 @@
+[3.828 s] s_gist  Y=1000000  X=10000  k=100
+PLOT,s_gist,vbase,100,0.9858,71.21736
+DIST,s_gist,vbase,100,0.9858,178958.2
+  vbase                    ef=100    recall 0.9858   71.2174 ms   178958.2 dist  (term_cond=50)
+
+[717.910 s] Done

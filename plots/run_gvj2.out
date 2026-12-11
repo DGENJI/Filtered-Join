@@ -1,0 +1,10 @@
+[skip] s_sift.log
+[skip] s_glove.log
+[skip] s_gist.log
+##### q_sift.log  04:26:27
+   rows=34  done=1
+##### q_glove.log  04:28:46
+   rows=34  done=1
+##### q_gist.log  04:31:20
+   rows=34  done=1
+ALL DONE 04:35:55
